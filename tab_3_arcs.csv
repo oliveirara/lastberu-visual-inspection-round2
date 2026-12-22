@@ -1,39 +1,39 @@
-Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_Type,Arc_Parent_Names,Arcs_Without_Parent,Has_Round1_System,Original_IDs,Automatic_Position,Mean_RA,Mean_DEC,Legacy_Viewer,Cutout,Decision_Ana,Members_to_merge,Correct_Position,Other_RA_DEC,Lens_Scale,Decision_William,Decision_Final,Comments
+Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_Type,Arc_Parent_Names,Arcs_Without_Parent,Has_Round1_System,Original_IDs,Automatic_Position,Mean_RA,Mean_DEC,Legacy_Viewer,Cutout,Decision_Ana,Members_to_merge,Correct_Position,Other_RA_DEC,Lens_Scale,Decision_William,Decision_Renan,Decision_Final,Comments
 535,only arcs,2,1.13,"1: J071722.3+374444.4
 2: J071722.3+374445.4","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.546
 2: 0.546","1: -
 2: -",MACSJ0717.5+3745,0,False,"1: MACSJ0717.5+3745[J071722+374444]
-2: MACSJ0717.5+3745[J071722+374445]",2 (tie),109.343166,37.74581,https://www.legacysurvey.org/viewer?ra=109.343166&dec=37.74581&layer=ls-dr10&zoom=16,cutouts_697/group_0535.jpg,,,,,,,,
+2: MACSJ0717.5+3745[J071722+374445]",2 (tie),109.343166,37.74581,https://www.legacysurvey.org/viewer?ra=109.343166&dec=37.74581&layer=ls-dr10&zoom=16,cutouts_697/group_0535.jpg,,,,,,,,,
 536,only arcs,2,1.22,"1: J003207.7+180722.3
 2: J003207.7+180723.5","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: -","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",RXCJ0032.1+1808,0,False,"1: RXCJ0032.1+1808[J003207+180722]
-2: RXCJ0032.1+1808[J003207+180723]",1 (tie),8.032292,18.123044,https://www.legacysurvey.org/viewer?ra=8.032292&dec=18.123044&layer=ls-dr10&zoom=16,cutouts_697/group_0536.jpg,,,,,,,,
+2: RXCJ0032.1+1808[J003207+180723]",1 (tie),8.032292,18.123044,https://www.legacysurvey.org/viewer?ra=8.032292&dec=18.123044&layer=ls-dr10&zoom=16,cutouts_697/group_0536.jpg,,,,,,,,,
 537,only arcs,2,1.55,"1: J213515.5-010312.8
 2: J213515.6-010311.6","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: -","1: -
 2: -","1: CLUSTER
 2: CLUSTER",MACSJ2135.2-0102,0,False,"1: MACSJ2135.2-0102[J213515-010312]
-2: MACSJ2135.2-0102[J213515-010311]",1 (tie),323.815,-1.053408,https://www.legacysurvey.org/viewer?ra=323.815&dec=-1.053408&layer=ls-dr10&zoom=16,cutouts_697/group_0537.jpg,,,,,,,,
+2: MACSJ2135.2-0102[J213515-010311]",1 (tie),323.815,-1.053408,https://www.legacysurvey.org/viewer?ra=323.815&dec=-1.053408&layer=ls-dr10&zoom=16,cutouts_697/group_0537.jpg,,,,,,,,,
 538,only arcs,2,1.66,"1: J003212.8+180702.1
 2: J003212.9+180703.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: -","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",RXCJ0032.1+1808,0,False,"1: RXCJ0032.1+1808[J003212+180702]
-2: RXCJ0032.1+1808[J003212+180703]",1 (tie),8.053645,18.117414,https://www.legacysurvey.org/viewer?ra=8.053645&dec=18.117414&layer=ls-dr10&zoom=16,cutouts_697/group_0538.jpg,,,,,,,,
+2: RXCJ0032.1+1808[J003212+180703]",1 (tie),8.053645,18.117414,https://www.legacysurvey.org/viewer?ra=8.053645&dec=18.117414&layer=ls-dr10&zoom=16,cutouts_697/group_0538.jpg,,,,,,,,,
 539,lens or cluster + arcs,2,1.98,"1: J041809.7-545733.6
 2: J041809.8-545735.0","1: Moustakas_et_al._2012
 2: Diehl_et_al._2017/Jacobs_et_al._2019/Moustakas_et_al._2012/Nord_et_al._2020/Rojas_et_al._2022","1: -
 2: 8.0/2.7/Confirmed/SL","1: -
 2: 0.61/0.53/0.613","1: -
 2: -",DESJ0418-5457,0,False,"1: DESJ0418−5457[J041809-545733]
-2: DESJ0418-5457/DESJ0418−5457/DES J0418-5457/DES J041809-545735",2,64.540813,-54.959545,https://www.legacysurvey.org/viewer?ra=64.540813&dec=-54.959545&layer=ls-dr10&zoom=16,cutouts_697/group_0539.jpg,,,,,,,,
+2: DESJ0418-5457/DESJ0418−5457/DES J0418-5457/DES J041809-545735",2,64.540813,-54.959545,https://www.legacysurvey.org/viewer?ra=64.540813&dec=-54.959545&layer=ls-dr10&zoom=16,cutouts_697/group_0539.jpg,,,,,,,,,
 540,lens or cluster + arcs,3,2.48,"1: J211356.1-011426.1
 2: J211356.2-011427.0
 3: J211356.3-011426.2","1: Moustakas_et_al._2012
@@ -46,28 +46,28 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: -
 3: GALAXY",DESJ2113-0114,0,False,"1: DESJ2113−0114[J211356-011426]
 2: DESJ2113−0114[J211356-011427]
-3: DESJ2113-0114/J2113-0114/DES J2113-0114",3,318.484299,-1.24069,https://www.legacysurvey.org/viewer?ra=318.484299&dec=-1.24069&layer=ls-dr10&zoom=16,cutouts_697/group_0540.jpg,,,,,,,,
+3: DESJ2113-0114/J2113-0114/DES J2113-0114",3,318.484299,-1.24069,https://www.legacysurvey.org/viewer?ra=318.484299&dec=-1.24069&layer=ls-dr10&zoom=16,cutouts_697/group_0540.jpg,,,,,,,,,
 541,only arcs,2,2.5,"1: J105506.2+554841.5
 2: J105506.5+554840.1","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: -
 2: -","1: CLUSTER
 2: CLUSTER",,2,False,"1: [J105506+554841]
-2: [J105506+554840]",1 (tie),163.776729,55.811346,https://www.legacysurvey.org/viewer?ra=163.776729&dec=55.811346&layer=ls-dr10&zoom=16,cutouts_697/group_0541.jpg,,,,,,,,
+2: [J105506+554840]",1 (tie),163.776729,55.811346,https://www.legacysurvey.org/viewer?ra=163.776729&dec=55.811346&layer=ls-dr10&zoom=16,cutouts_697/group_0541.jpg,,,,,,,,,
 542,only arcs,2,3.2,"1: J114933.5+222445.7
 2: J114933.7+222448.3","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.544
 2: 0.544","1: CLUSTER
 2: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114933+222445]
-2: MACSJ1149.5+2223[J114933+222448]",1 (tie),177.39025,22.413064,https://www.legacysurvey.org/viewer?ra=177.39025&dec=22.413064&layer=ls-dr10&zoom=16,cutouts_697/group_0542.jpg,,,,,,,,
+2: MACSJ1149.5+2223[J114933+222448]",1 (tie),177.39025,22.413064,https://www.legacysurvey.org/viewer?ra=177.39025&dec=22.413064&layer=ls-dr10&zoom=16,cutouts_697/group_0542.jpg,,,,,,,,,
 543,only arcs,2,3.39,"1: J111549.8+013002.7
 2: J111550.0+013001.1","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: -
 2: -","1: CLUSTER
 2: CLUSTER",,2,False,"1: [J111549+013002]
-2: [J111550+013001]",1 (tie),168.958042,1.500529,https://www.legacysurvey.org/viewer?ra=168.958042&dec=1.500529&layer=ls-dr10&zoom=16,cutouts_697/group_0543.jpg,,,,,,,,
+2: [J111550+013001]",1 (tie),168.958042,1.500529,https://www.legacysurvey.org/viewer?ra=168.958042&dec=1.500529&layer=ls-dr10&zoom=16,cutouts_697/group_0543.jpg,,,,,,,,,
 544,lens or cluster + arcs,3,3.4,"1: J010423.4-534157.4
 2: J010423.5-534200.4
 3: J010423.6-534158.0","1: Moustakas_et_al._2012
@@ -80,7 +80,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: -
 3: -",DESJ0104-5341,0,False,"1: DESJ0104−5341[J010423-534157]
 2: DESJ0104−5341[J010423-534200]
-3: DESJ0104-5341/DESJ0104−5341/DES J0104-5341",3,16.098052,-53.699619,https://www.legacysurvey.org/viewer?ra=16.098052&dec=-53.699619&layer=ls-dr10&zoom=16,cutouts_697/group_0544.jpg,,,,,,,,
+3: DESJ0104-5341/DESJ0104−5341/DES J0104-5341",3,16.098052,-53.699619,https://www.legacysurvey.org/viewer?ra=16.098052&dec=-53.699619&layer=ls-dr10&zoom=16,cutouts_697/group_0544.jpg,,,,,,,,,
 545,lens or cluster + arcs,3,3.49,"1: J010842.0+062443.5
 2: J010842.2+062443.1
 3: J010842.2+062445.3","1: Moustakas_et_al._2012/Stein_et_al._2022/Wen_et_al._2011
@@ -93,7 +93,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",,5,False,"1: [J010841+062443]/J0108+0624/13998098/SDSS J010842.0+062443
 2: [J010842+062442]/[J010842+062443]
-3: [J010842+062445]/[J010842+062444]",1,17.175692,6.412225,https://www.legacysurvey.org/viewer?ra=17.175692&dec=6.412225&layer=ls-dr10&zoom=16,cutouts_697/group_0545.jpg,,,,,,,,
+3: [J010842+062445]/[J010842+062444]",1,17.175692,6.412225,https://www.legacysurvey.org/viewer?ra=17.175692&dec=6.412225&layer=ls-dr10&zoom=16,cutouts_697/group_0545.jpg,,,,,,,,,
 546,only arcs,3,3.85,"1: J002534.0-122311.5
 2: J002534.0-122314.3
 3: J002534.0-122315.3","1: Moustakas_et_al._2012
@@ -106,35 +106,35 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ0025.4-1222,0,False,"1: MACSJ0025.4-1222[J002534-122311]
 2: MACSJ0025.4-1222[J002534-122314]
-3: MACSJ0025.4-1222[J002534-122315]",3 (tie),6.392041,-12.387158,https://www.legacysurvey.org/viewer?ra=6.392041&dec=-12.387158&layer=ls-dr10&zoom=16,cutouts_697/group_0546.jpg,,,,,,,,
+3: MACSJ0025.4-1222[J002534-122315]",3 (tie),6.392041,-12.387158,https://www.legacysurvey.org/viewer?ra=6.392041&dec=-12.387158&layer=ls-dr10&zoom=16,cutouts_697/group_0546.jpg,,,,,,,,,
 547,only arcs,2,3.96,"1: J041732.4-115454.2
 2: J041732.6-115455.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: -
 2: -","1: CLUSTER
-2: CLUSTER",MACSJ0417.5–1154,0,False,"1: MACSJ0417.5–1154[J041732-115454]
-2: MACSJ0417.5–1154[J041732-115455]",1 (tie),64.385542,-11.915211,https://www.legacysurvey.org/viewer?ra=64.385542&dec=-11.915211&layer=ls-dr10&zoom=16,cutouts_697/group_0547.jpg,,,,,,,,
+2: CLUSTER",MACSJ0417.5-1154,0,False,"1: MACSJ0417.5–1154[J041732-115454]
+2: MACSJ0417.5–1154[J041732-115455]",1 (tie),64.385542,-11.915211,https://www.legacysurvey.org/viewer?ra=64.385542&dec=-11.915211&layer=ls-dr10&zoom=16,cutouts_697/group_0547.jpg,,,,,,,,,
 548,only arcs,2,4.03,"1: J163211.9+350028.5
 2: J163212.0+350032.5","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: -
 2: -","1: CLUSTER
 2: CLUSTER",,2,False,"1: [J163211+350028]
-2: [J163212+350032]",1 (tie),248.049905,35.00849,https://www.legacysurvey.org/viewer?ra=248.049905&dec=35.00849&layer=ls-dr10&zoom=16,cutouts_697/group_0548.jpg,,,,,,,,
+2: [J163212+350032]",1 (tie),248.049905,35.00849,https://www.legacysurvey.org/viewer?ra=248.049905&dec=35.00849&layer=ls-dr10&zoom=16,cutouts_697/group_0548.jpg,,,,,,,,,
 549,lens or cluster + arcs,2,4.15,"1: J022709.8-451631.1
 2: J022710.2-451629.4","1: Diehl_et_al._2017/Moustakas_et_al._2012/Nord_et_al._2020/O'Donnell_et_al._2022
 2: Moustakas_et_al._2012","1: 7.0/Confirmed/7
 2: -","1: 0.43/0.4347/0.44
 2: -","1: -
 2: -",DESJ0227-4516,0,False,"1: DESJ0227-4516/DESJ0227−4516/DES J0227-4516
-2: DESJ0227−4516[J022710-451629]",1,36.79175,-45.275079,https://www.legacysurvey.org/viewer?ra=36.79175&dec=-45.275079&layer=ls-dr10&zoom=16,cutouts_697/group_0549.jpg,,,,,,,,
+2: DESJ0227−4516[J022710-451629]",1,36.79175,-45.275079,https://www.legacysurvey.org/viewer?ra=36.79175&dec=-45.275079&layer=ls-dr10&zoom=16,cutouts_697/group_0549.jpg,,,,,,,,,
 550,only arcs,2,4.46,"1: J003211.3+180626.5
 2: J003211.6+180627.1","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",RXCJ0032.1+1808,0,False,"1: RXCJ0032.1+1808[J003211+180626]
-2: RXCJ0032.1+1808[J003211+180627]",1 (tie),8.047854,18.107462,https://www.legacysurvey.org/viewer?ra=8.047854&dec=18.107462&layer=ls-dr10&zoom=16,cutouts_697/group_0550.jpg,,,,,,,,
+2: RXCJ0032.1+1808[J003211+180627]",1 (tie),8.047854,18.107462,https://www.legacysurvey.org/viewer?ra=8.047854&dec=18.107462&layer=ls-dr10&zoom=16,cutouts_697/group_0550.jpg,,,,,,,,,
 551,only arcs,3,4.5,"1: J142039.9+395439.7
 2: J142040.0+395442.5
 3: J142040.0+395444.1","1: Moustakas_et_al._2012
@@ -147,14 +147,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",,3,False,"1: [J142039+395439]
 2: [J142040+395442]
-3: [J142040+395444]",1 (tie),215.166875,39.911707,https://www.legacysurvey.org/viewer?ra=215.166875&dec=39.911707&layer=ls-dr10&zoom=16,cutouts_697/group_0551.jpg,,,,,,,,
+3: [J142040+395444]",1 (tie),215.166875,39.911707,https://www.legacysurvey.org/viewer?ra=215.166875&dec=39.911707&layer=ls-dr10&zoom=16,cutouts_697/group_0551.jpg,,,,,,,,,
 552,only arcs,2,4.57,"1: J114943.9+221859.5
 2: J114944.1+221903.4","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.544
 2: 0.544","1: CLUSTER
 2: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114943+221859]
-2: MACSJ1149.5+2223[J114944+221903]",1 (tie),177.433667,22.317085,https://www.legacysurvey.org/viewer?ra=177.433667&dec=22.317085&layer=ls-dr10&zoom=16,cutouts_697/group_0552.jpg,,,,,,,,
+2: MACSJ1149.5+2223[J114944+221903]",1 (tie),177.433667,22.317085,https://www.legacysurvey.org/viewer?ra=177.433667&dec=22.317085&layer=ls-dr10&zoom=16,cutouts_697/group_0552.jpg,,,,,,,,,
 553,lens or cluster + arcs,3,4.84,"1: J232128.3-463046.6
 2: J232128.3-463049.1
 3: J232128.6-463050.6","1: Moustakas_et_al._2012
@@ -167,14 +167,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: -
 3: -",DESJ2321-4630,0,False,"1: DESJ2321−4630[J232128-463046]
 2: DESJ2321-4630/DESJ2321−4630/DES J2321-4630/DES J232128-463049
-3: DESJ2321−4630[J232128-463050]",2,350.36858,-46.513559,https://www.legacysurvey.org/viewer?ra=350.36858&dec=-46.513559&layer=ls-dr10&zoom=16,cutouts_697/group_0553.jpg,,,,,,,,
+3: DESJ2321−4630[J232128-463050]",2,350.36858,-46.513559,https://www.legacysurvey.org/viewer?ra=350.36858&dec=-46.513559&layer=ls-dr10&zoom=16,cutouts_697/group_0553.jpg,,,,,,,,,
 554,only arcs,2,5.09,"1: J221148.8-035017.5
 2: J221149.0-035013.5","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: 0.397
 2: 0.397","1: CLUSTER
 2: CLUSTER",RXCJ2211.7-0349,0,False,"1: RXCJ2211.7-0349[J221148-035017]
-2: RXCJ2211.7-0349[J221149-035013]",1 (tie),332.953938,-3.837658,https://www.legacysurvey.org/viewer?ra=332.953938&dec=-3.837658&layer=ls-dr10&zoom=16,cutouts_697/group_0554.jpg,,,,,,,,
+2: RXCJ2211.7-0349[J221149-035013]",1 (tie),332.953938,-3.837658,https://www.legacysurvey.org/viewer?ra=332.953938&dec=-3.837658&layer=ls-dr10&zoom=16,cutouts_697/group_0554.jpg,,,,,,,,,
 555,lens or cluster + arcs,5,5.23,"1: J000451.5-010319.0
 2: J000451.6-010320.7
 3: J000451.7-010318.2
@@ -199,21 +199,21 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: SDSSJ0004-0103[J000451-010320]
 3: DESJ0004-0103/HSC J0004-0103/DES J000451-010318
 4: SDSSJ0004-0103[J000451-010321]
-5: J0004-0103/HSCJ000451.84-010316.6",3,1.215379,-1.055326,https://www.legacysurvey.org/viewer?ra=1.215379&dec=-1.055326&layer=ls-dr10&zoom=16,cutouts_697/group_0555.jpg,,,,,,,,
+5: J0004-0103/HSCJ000451.84-010316.6",3,1.215379,-1.055326,https://www.legacysurvey.org/viewer?ra=1.215379&dec=-1.055326&layer=ls-dr10&zoom=16,cutouts_697/group_0555.jpg,,,,,,,,,
 556,lens or cluster + arcs,2,5.53,"1: J162335.1+263428.0
 2: J162335.5+263429.1","1: Gioia_et_al._1990/Sand_et_al._2005
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.426
 2: -","1: CLUSTER
 2: CLUSTER",,1,False,"1: MS1621.5+2640/MS1621
-2: [J162335+263429]",1,245.897324,26.574608,https://www.legacysurvey.org/viewer?ra=245.897324&dec=26.574608&layer=ls-dr10&zoom=16,cutouts_697/group_0556.jpg,,,,,,,,
+2: [J162335+263429]",1,245.897324,26.574608,https://www.legacysurvey.org/viewer?ra=245.897324&dec=26.574608&layer=ls-dr10&zoom=16,cutouts_697/group_0556.jpg,,,,,,,,,
 557,lens or cluster + arcs,2,5.75,"1: J002529.2-122242.5
 2: J002529.3-122237.0","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: A","1: 0.584
 2: 0.584","1: CLUSTER
 2: CLUSTER",MACSJ0025.4-1222,0,False,"1: MACSJ0025.4-1222[J002529-122242]
-2: MACSJ0025.4-1222",2,6.372189,-12.377727,https://www.legacysurvey.org/viewer?ra=6.372189&dec=-12.377727&layer=ls-dr10&zoom=16,cutouts_697/group_0557.jpg,,,,,,,,
+2: MACSJ0025.4-1222",2,6.372189,-12.377727,https://www.legacysurvey.org/viewer?ra=6.372189&dec=-12.377727&layer=ls-dr10&zoom=16,cutouts_697/group_0557.jpg,,,,,,,,,
 558,only arcs,4,6.0,"1: J085139.6+333046.7
 2: J085139.6+333047.5
 3: J085139.9+333048.3
@@ -232,7 +232,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",,4,False,"1: [J085139+333046]
 2: [J085139+333047]
 3: [J085139+333048]
-4: [J085140+333049]",1 (tie),132.915844,33.513358,https://www.legacysurvey.org/viewer?ra=132.915844&dec=33.513358&layer=ls-dr10&zoom=16,cutouts_697/group_0558.jpg,,,,,,,,
+4: [J085140+333049]",1 (tie),132.915844,33.513358,https://www.legacysurvey.org/viewer?ra=132.915844&dec=33.513358&layer=ls-dr10&zoom=16,cutouts_697/group_0558.jpg,,,,,,,,,
 559,lens or cluster + arcs,4,6.5,"1: J012042.0-514349.6
 2: J012042.2-514353.0
 3: J012042.4-514350.8
@@ -251,7 +251,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: -",DESJ0120-5143,0,False,"1: DESJ0120−5143[J012042-514349]
 2: DESJ0120-5143/J0120-5143/DES J0120-5143/DES J012042-514353
 3: DESJ0120−5143[J012042-514350]
-4: DESJ0120−5143[J012042-514353]",2,20.176411,-51.731078,https://www.legacysurvey.org/viewer?ra=20.176411&dec=-51.731078&layer=ls-dr10&zoom=16,cutouts_697/group_0559.jpg,,,,,,,,
+4: DESJ0120−5143[J012042-514353]",2,20.176411,-51.731078,https://www.legacysurvey.org/viewer?ra=20.176411&dec=-51.731078&layer=ls-dr10&zoom=16,cutouts_697/group_0559.jpg,,,,,,,,,
 560,lens or cluster + arcs,3,6.56,"1: J234929.7-511337.4
 2: J234929.8-511343.8
 3: J234930.0-511339.0","1: Moustakas_et_al._2012
@@ -264,28 +264,28 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: -
 3: GALAXY",DESJ2349-5113,0,False,"1: DESJ2349−5113[J234929-511337]
 2: DESJ2349−5113[J234929-511343]
-3: DESJ2349-5113/J2349-5113/DES J2349-5113/DES J234930-511339",3,357.374477,-51.227811,https://www.legacysurvey.org/viewer?ra=357.374477&dec=-51.227811&layer=ls-dr10&zoom=16,cutouts_697/group_0560.jpg,,,,,,,,
+3: DESJ2349-5113/J2349-5113/DES J2349-5113/DES J234930-511339",3,357.374477,-51.227811,https://www.legacysurvey.org/viewer?ra=357.374477&dec=-51.227811&layer=ls-dr10&zoom=16,cutouts_697/group_0560.jpg,,,,,,,,,
 561,only arcs,2,6.66,"1: J224915.1-443346.1
 2: J224915.5-443341.1","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.351
 2: 0.351","1: CLUSTER
 2: CLUSTER",RXCJ2248.7-4431,0,False,"1: RXCJ2248.7-4431[J224915-443346]
-2: RXCJ2248.7-4431[J224915-443340]/RXCJ2248.7-4431[J224915-443341]",1 (tie),342.313854,-44.562131,https://www.legacysurvey.org/viewer?ra=342.313854&dec=-44.562131&layer=ls-dr10&zoom=16,cutouts_697/group_0561.jpg,,,,,,,,
+2: RXCJ2248.7-4431[J224915-443340]/RXCJ2248.7-4431[J224915-443341]",1 (tie),342.313854,-44.562131,https://www.legacysurvey.org/viewer?ra=342.313854&dec=-44.562131&layer=ls-dr10&zoom=16,cutouts_697/group_0561.jpg,,,,,,,,,
 562,only arcs,2,7.02,"1: J041630.4-240600.7
 2: J041630.8-240557.3","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",MACSJ0416.1-2403,0,False,"1: MACSJ0416.1−2403[J041630-240601]/MACSJ0416.1−2403[J041630-240600]
-2: MACSJ0416.1−2403[J041630-240557]",1 (tie),64.127771,-24.099728,https://www.legacysurvey.org/viewer?ra=64.127771&dec=-24.099728&layer=ls-dr10&zoom=16,cutouts_697/group_0562.jpg,,,,,,,,
+2: MACSJ0416.1−2403[J041630-240557]",1 (tie),64.127771,-24.099728,https://www.legacysurvey.org/viewer?ra=64.127771&dec=-24.099728&layer=ls-dr10&zoom=16,cutouts_697/group_0562.jpg,,,,,,,,,
 563,only arcs,2,7.24,"1: J224317.9-093540.2
 2: J224318.0-093547.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: -
 2: -","1: CLUSTER
 2: CLUSTER",,2,False,"1: [J224317-093540]
-2: [J224318-093547]",1 (tie),340.824938,-9.595494,https://www.legacysurvey.org/viewer?ra=340.824938&dec=-9.595494&layer=ls-dr10&zoom=16,cutouts_697/group_0563.jpg,,,,,,,,
+2: [J224318-093547]",1 (tie),340.824938,-9.595494,https://www.legacysurvey.org/viewer?ra=340.824938&dec=-9.595494&layer=ls-dr10&zoom=16,cutouts_697/group_0563.jpg,,,,,,,,,
 564,lens or cluster + arcs,3,7.76,"1: J001418.7-302133.8
 2: J001418.9-302128.2
 3: J001419.1-302127.8","1: Storfer_et_al._2024
@@ -298,7 +298,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",Abell2744,0,False,"1: DESI-003.5782-30.3594
 2: Abell2744[J001418-302128]
-3: Abell2744[J001419-302127]",1,3.579012,-30.358324,https://www.legacysurvey.org/viewer?ra=3.579012&dec=-30.358324&layer=ls-dr10&zoom=16,cutouts_697/group_0564.jpg,,,,,,,,
+3: Abell2744[J001419-302127]",1,3.579012,-30.358324,https://www.legacysurvey.org/viewer?ra=3.579012&dec=-30.358324&layer=ls-dr10&zoom=16,cutouts_697/group_0564.jpg,,,,,,,,,
 565,only arcs,3,8.28,"1: J094527.4-083853.4
 2: J094527.5-083856.4
 3: J094527.7-083901.0","1: Moustakas_et_al._2012
@@ -311,7 +311,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",Abell868,0,False,"1: Abell868[J094527-083853]
 2: Abell868[J094527-083856]
-3: Abell868[J094527-083901]",1 (tie),146.364958,-8.649165,https://www.legacysurvey.org/viewer?ra=146.364958&dec=-8.649165&layer=ls-dr10&zoom=16,cutouts_697/group_0565.jpg,,,,,,,,
+3: Abell868[J094527-083901]",1 (tie),146.364958,-8.649165,https://www.legacysurvey.org/viewer?ra=146.364958&dec=-8.649165&layer=ls-dr10&zoom=16,cutouts_697/group_0565.jpg,,,,,,,,,
 566,only arcs,3,8.5,"1: J032942.1-021229.8
 2: J032942.5-021227.5
 3: J032942.6-021225.9","1: Moustakas_et_al._2012
@@ -324,14 +324,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ0329.6-0211,0,False,"1: MACSJ0329.6-0211[J032942-021229]
 2: MACSJ0329.6−0211[J032942-021227]
-3: MACSJ0329.6−0211[J032942-021225]/MACSJ0329.6-0211[J032942-021226]",1 (tie),52.426826,-2.207722,https://www.legacysurvey.org/viewer?ra=52.426826&dec=-2.207722&layer=ls-dr10&zoom=16,cutouts_697/group_0566.jpg,,,,,,,,
+3: MACSJ0329.6−0211[J032942-021225]/MACSJ0329.6-0211[J032942-021226]",1 (tie),52.426826,-2.207722,https://www.legacysurvey.org/viewer?ra=52.426826&dec=-2.207722&layer=ls-dr10&zoom=16,cutouts_697/group_0566.jpg,,,,,,,,,
 567,only arcs,2,8.85,"1: J115518.2+232355.3
 2: J115518.8+232357.1","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: 0.1427
 2: 0.1427","1: CLUSTER
 2: CLUSTER",Abell1413,0,False,"1: Abell1413[J115518+232355]
-2: Abell1413[J115518+232357]",1 (tie),178.82723,23.39896,https://www.legacysurvey.org/viewer?ra=178.82723&dec=23.39896&layer=ls-dr10&zoom=16,cutouts_697/group_0567.jpg,,,,,,,,
+2: Abell1413[J115518+232357]",1 (tie),178.82723,23.39896,https://www.legacysurvey.org/viewer?ra=178.82723&dec=23.39896&layer=ls-dr10&zoom=16,cutouts_697/group_0567.jpg,,,,,,,,,
 568,only arcs,3,9.0,"1: J002531.9-122305.0
 2: J002531.9-122306.2
 3: J002532.1-122258.1","1: Moustakas_et_al._2012
@@ -344,7 +344,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ0025.4-1222,0,False,"1: MACSJ0025.4-1222[J002531-122305]
 2: MACSJ0025.4-1222[J002531-122306]
-3: MACSJ0025.4-1222[J002532-122258]",2 (tie),6.383278,-12.384206,https://www.legacysurvey.org/viewer?ra=6.383278&dec=-12.384206&layer=ls-dr10&zoom=16,cutouts_697/group_0568.jpg,,,,,,,,
+3: MACSJ0025.4-1222[J002532-122258]",2 (tie),6.383278,-12.384206,https://www.legacysurvey.org/viewer?ra=6.383278&dec=-12.384206&layer=ls-dr10&zoom=16,cutouts_697/group_0568.jpg,,,,,,,,,
 569,lens or cluster + arcs,4,9.22,"1: J004105.8-415535.9
 2: J004105.9-415531.1
 3: J004106.2-415528.3
@@ -363,7 +363,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: -",DESJ0041-4155,0,False,"1: DESJ0041−4155[J004105-415535]
 2: DESJ0041−4155[J004105-415531]
 3: DESJ0041−4155[J004106-415528]
-4: DESJ0041-4155/DESJ0041−4155/DES J0041-4155",4,10.275512,-41.9258,https://www.legacysurvey.org/viewer?ra=10.275512&dec=-41.9258&layer=ls-dr10&zoom=16,cutouts_697/group_0569.jpg,,,,,,,,
+4: DESJ0041-4155/DESJ0041−4155/DES J0041-4155",4,10.275512,-41.9258,https://www.legacysurvey.org/viewer?ra=10.275512&dec=-41.9258&layer=ls-dr10&zoom=16,cutouts_697/group_0569.jpg,,,,,,,,,
 570,lens or cluster + arcs,3,9.23,"1: J163246.9+053432.9
 2: J163247.0+053440.5
 3: J163247.2+053441.2","1: Moustakas_et_al._2012/Richard_et_al._2010/Sand_et_al._2005
@@ -376,14 +376,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",Abell2204,0,False,"1: J1632+0534/A 2204/A2204
 2: Abell2204[J163247+053440]
-3: Abell2204[J163247+053441]",1,248.196083,5.577292,https://www.legacysurvey.org/viewer?ra=248.196083&dec=5.577292&layer=ls-dr10&zoom=16,cutouts_697/group_0570.jpg,,,,,,,,
+3: Abell2204[J163247+053441]",1,248.196083,5.577292,https://www.legacysurvey.org/viewer?ra=248.196083&dec=5.577292&layer=ls-dr10&zoom=16,cutouts_697/group_0570.jpg,,,,,,,,,
 571,only arcs,2,9.52,"1: J193149.8-263406.8
 2: J193150.5-263409.0","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: -
 2: -","1: CLUSTER
 2: CLUSTER",,2,False,"1: [J193149-263406]
-2: [J193150-263409]",1 (tie),292.95927,-26.568885,https://www.legacysurvey.org/viewer?ra=292.95927&dec=-26.568885&layer=ls-dr10&zoom=16,cutouts_697/group_0571.jpg,,,,,,,,
+2: [J193150-263409]",1 (tie),292.95927,-26.568885,https://www.legacysurvey.org/viewer?ra=292.95927&dec=-26.568885&layer=ls-dr10&zoom=16,cutouts_697/group_0571.jpg,,,,,,,,,
 572,lens or cluster + arcs,8,9.56,"1: J142040.3+395509.8
 2: J142040.5+395513.6
 3: J142040.7+395508.8
@@ -426,14 +426,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: [J142040+395515]
 6: [J142040+395507]
 7: [J142041+395513]
-8: [J142041+395514]",1,215.169938,39.920041,https://www.legacysurvey.org/viewer?ra=215.169938&dec=39.920041&layer=ls-dr10&zoom=16,cutouts_697/group_0572.jpg,,,,,,,,
+8: [J142041+395514]",1,215.169938,39.920041,https://www.legacysurvey.org/viewer?ra=215.169938&dec=39.920041&layer=ls-dr10&zoom=16,cutouts_697/group_0572.jpg,,,,,,,,,
 573,only arcs,2,9.6,"1: J213511.5-010334.7
 2: J213512.1-010337.1","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: -
 2: -","1: CLUSTER
 2: CLUSTER",MACSJ2135.2-0102,0,False,"1: MACSJ2135.2-0102[J213511-010334]
-2: MACSJ2135.2-0102[J213512-010337]",1 (tie),323.799542,-1.059998,https://www.legacysurvey.org/viewer?ra=323.799542&dec=-1.059998&layer=ls-dr10&zoom=16,cutouts_697/group_0573.jpg,,,,,,,,
+2: MACSJ2135.2-0102[J213512-010337]",1 (tie),323.799542,-1.059998,https://www.legacysurvey.org/viewer?ra=323.799542&dec=-1.059998&layer=ls-dr10&zoom=16,cutouts_697/group_0573.jpg,,,,,,,,,
 574,only arcs,6,9.95,"1: J114936.5+222535.7
 2: J114936.7+222537.9
 3: J114936.8+222532.2
@@ -464,7 +464,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: MACSJ1149.5+2223[J114936+222532]
 4: MACSJ1149.5+2223[J114936+222537]
 5: MACSJ1149.5+2223[J114937+222531]
-6: MACSJ1149.5+2223[J114937+222534]",1 (tie),177.403764,22.426401,https://www.legacysurvey.org/viewer?ra=177.403764&dec=22.426401&layer=ls-dr10&zoom=16,cutouts_697/group_0574.jpg,,,,,,,,
+6: MACSJ1149.5+2223[J114937+222534]",1 (tie),177.403764,22.426401,https://www.legacysurvey.org/viewer?ra=177.403764&dec=22.426401&layer=ls-dr10&zoom=16,cutouts_697/group_0574.jpg,,,,,,,,,
 575,lens or cluster + arcs,4,11.06,"1: J035713.0-475648.7
 2: J035713.3-475655.1
 3: J035713.7-475657.0
@@ -483,7 +483,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: -",DESJ0357-4756,0,False,"1: DESJ0357−4756[J035713-475648]
 2: DESJ0357−4756[J035713-475655]
 3: DESJ0357−4756[J035713-475657]
-4: DESJ0357-4756/DESJ0357−4756/DES J0357-4756",4,59.306112,-47.947752,https://www.legacysurvey.org/viewer?ra=59.306112&dec=-47.947752&layer=ls-dr10&zoom=16,cutouts_697/group_0575.jpg,,,,,,,,
+4: DESJ0357-4756/DESJ0357−4756/DES J0357-4756",4,59.306112,-47.947752,https://www.legacysurvey.org/viewer?ra=59.306112&dec=-47.947752&layer=ls-dr10&zoom=16,cutouts_697/group_0575.jpg,,,,,,,,,
 576,lens or cluster + arcs,5,11.28,"1: J045406.4-101324.3
 2: J045406.6-101321.0
 3: J045406.8-101321.7
@@ -508,7 +508,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: Abell521a[J045406-101321]
 3: DESI-073.5286-10.2227
 4: J0454-1013/A 521
-5: Abell521a[J045407-101317]",4,73.528237,-10.222737,https://www.legacysurvey.org/viewer?ra=73.528237&dec=-10.222737&layer=ls-dr10&zoom=16,cutouts_697/group_0576.jpg,,,,,,,,
+5: Abell521a[J045407-101317]",4,73.528237,-10.222737,https://www.legacysurvey.org/viewer?ra=73.528237&dec=-10.222737&layer=ls-dr10&zoom=16,cutouts_697/group_0576.jpg,,,,,,,,,
 577,lens or cluster + arcs,3,11.37,"1: J163210.2+350029.7
 2: J163210.2+350038.6
 3: J163210.3+350041.0","1: Moustakas_et_al._2012
@@ -521,7 +521,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",,2,False,"1: SDSSJ1632+3500
 2: [J163210+350038]
-3: [J163210+350041]",1,248.042778,35.01013,https://www.legacysurvey.org/viewer?ra=248.042778&dec=35.01013&layer=ls-dr10&zoom=16,cutouts_697/group_0577.jpg,,,,,,,,
+3: [J163210+350041]",1,248.042778,35.01013,https://www.legacysurvey.org/viewer?ra=248.042778&dec=35.01013&layer=ls-dr10&zoom=16,cutouts_697/group_0577.jpg,,,,,,,,,
 578,only arcs,4,11.56,"1: J193148.4-263458.0
 2: J193148.7-263500.8
 3: J193148.9-263501.6
@@ -540,7 +540,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",,4,False,"1: [J193148-263458]
 2: [J193148-263500]
 3: [J193148-263501]
-4: [J193149-263501]",1 (tie),292.953594,-26.58346,https://www.legacysurvey.org/viewer?ra=292.953594&dec=-26.58346&layer=ls-dr10&zoom=16,cutouts_697/group_0578.jpg,,,,,,,,
+4: [J193149-263501]",1 (tie),292.953594,-26.58346,https://www.legacysurvey.org/viewer?ra=292.953594&dec=-26.58346&layer=ls-dr10&zoom=16,cutouts_697/group_0578.jpg,,,,,,,,,
 579,only arcs,3,11.57,"1: J042934.1-025310.5
 2: J042934.7-025308.6
 3: J042934.9-025314.7","1: Moustakas_et_al._2012
@@ -553,7 +553,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",,3,False,"1: [J042934-025310]
 2: [J042934-025308]
-3: [J042934-025314]",1 (tie),67.394222,-2.886479,https://www.legacysurvey.org/viewer?ra=67.394222&dec=-2.886479&layer=ls-dr10&zoom=16,cutouts_697/group_0579.jpg,,,,,,,,
+3: [J042934-025314]",1 (tie),67.394222,-2.886479,https://www.legacysurvey.org/viewer?ra=67.394222&dec=-2.886479&layer=ls-dr10&zoom=16,cutouts_697/group_0579.jpg,,,,,,,,,
 580,lens or cluster + arcs,4,11.8,"1: J111504.2+164532.3
 2: J111504.3+164538.6
 3: J111504.4+164526.8
@@ -572,14 +572,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",,3,False,"1: [J111504+164532]
 2: DESI-168.7683+16.7607/SDSSJ1115+1645/SDSS J1115+1645/SDSS J111504.4+164538
 3: [J111504+164526]
-4: [J111504+164531]",2,168.768546,16.758966,https://www.legacysurvey.org/viewer?ra=168.768546&dec=16.758966&layer=ls-dr10&zoom=16,cutouts_697/group_0580.jpg,,,,,,,,
+4: [J111504+164531]",2,168.768546,16.758966,https://www.legacysurvey.org/viewer?ra=168.768546&dec=16.758966&layer=ls-dr10&zoom=16,cutouts_697/group_0580.jpg,,,,,,,,,
 581,only arcs,2,11.92,"1: J001357.0-302151.7
 2: J001357.9-302153.6","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.308
 2: 0.308","1: CLUSTER
 2: CLUSTER",Abell2744,0,False,"1: Abell2744[J001357-302151]
-2: Abell2744[J001357-302153]",1 (tie),3.489479,-30.364635,https://www.legacysurvey.org/viewer?ra=3.489479&dec=-30.364635&layer=ls-dr10&zoom=16,cutouts_697/group_0581.jpg,,,,,,,,
+2: Abell2744[J001357-302153]",1 (tie),3.489479,-30.364635,https://www.legacysurvey.org/viewer?ra=3.489479&dec=-30.364635&layer=ls-dr10&zoom=16,cutouts_697/group_0581.jpg,,,,,,,,,
 582,only arcs,7,11.95,"1: J224851.4-443100.5
 2: J224851.4-443104.8
 3: J224851.5-443107.8
@@ -616,49 +616,49 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: RXCJ2248.7-4431[J224851-443109]/RXCJ2248.7-4431[J224851-443108]
 5: RXCJ2248.7-4431[J224851-443110]
 6: RXCJ2248.7-4431[J224852-443106]
-7: RXCJ2248.7-4431[J224852-443107]",1 (tie),342.215783,-44.518489,https://www.legacysurvey.org/viewer?ra=342.215783&dec=-44.518489&layer=ls-dr10&zoom=16,cutouts_697/group_0582.jpg,,,,,,,,
+7: RXCJ2248.7-4431[J224852-443107]",1 (tie),342.215783,-44.518489,https://www.legacysurvey.org/viewer?ra=342.215783&dec=-44.518489&layer=ls-dr10&zoom=16,cutouts_697/group_0582.jpg,,,,,,,,,
 583,only arcs,2,12.82,"1: J224912.7-443204.7
 2: J224913.7-443157.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.351
 2: 0.351","1: CLUSTER
 2: CLUSTER",RXCJ2248.7-4431,0,False,"1: RXCJ2248.7-4431[J224912-443204]
-2: RXCJ2248.7-4431[J224913-443157]",1 (tie),342.305271,-44.533614,https://www.legacysurvey.org/viewer?ra=342.305271&dec=-44.533614&layer=ls-dr10&zoom=16,cutouts_697/group_0583.jpg,,,,,,,,
+2: RXCJ2248.7-4431[J224913-443157]",1 (tie),342.305271,-44.533614,https://www.legacysurvey.org/viewer?ra=342.305271&dec=-44.533614&layer=ls-dr10&zoom=16,cutouts_697/group_0583.jpg,,,,,,,,,
 584,only arcs,2,13.17,"1: J041610.5-240550.0
 2: J041611.0-240539.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",MACSJ0416.1-2403,0,False,"1: MACSJ0416.1−2403[J041610-240550]
-2: MACSJ0416.1−2403[J041611-240539]",1 (tie),64.044938,-24.095743,https://www.legacysurvey.org/viewer?ra=64.044938&dec=-24.095743&layer=ls-dr10&zoom=16,cutouts_697/group_0584.jpg,,,,,,,,
+2: MACSJ0416.1−2403[J041611-240539]",1 (tie),64.044938,-24.095743,https://www.legacysurvey.org/viewer?ra=64.044938&dec=-24.095743&layer=ls-dr10&zoom=16,cutouts_697/group_0584.jpg,,,,,,,,,
 585,only arcs,2,13.47,"1: J142344.6+240428.8
 2: J142344.6+240442.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.543
 2: 0.543","1: CLUSTER
 2: CLUSTER",MACSJ1423.8+2404,0,False,"1: MACSJ1423.8+2404[J142344+240428]
-2: MACSJ1423.8+2404[J142344+240442]",2 (tie),215.936021,24.076548,https://www.legacysurvey.org/viewer?ra=215.936021&dec=24.076548&layer=ls-dr10&zoom=16,cutouts_697/group_0585.jpg,,,,,,,,
+2: MACSJ1423.8+2404[J142344+240442]",2 (tie),215.936021,24.076548,https://www.legacysurvey.org/viewer?ra=215.936021&dec=24.076548&layer=ls-dr10&zoom=16,cutouts_697/group_0585.jpg,,,,,,,,,
 586,only arcs,2,13.51,"1: J114944.9+221806.0
 2: J114945.7+221758.7","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.544
 2: 0.544","1: CLUSTER
 2: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114944+221806]
-2: MACSJ1149.5+2223[J114945+221758]",1 (tie),177.439125,22.300667,https://www.legacysurvey.org/viewer?ra=177.439125&dec=22.300667&layer=ls-dr10&zoom=16,cutouts_697/group_0586.jpg,,,,,,,,
+2: MACSJ1149.5+2223[J114945+221758]",1 (tie),177.439125,22.300667,https://www.legacysurvey.org/viewer?ra=177.439125&dec=22.300667&layer=ls-dr10&zoom=16,cutouts_697/group_0586.jpg,,,,,,,,,
 587,only arcs,2,13.96,"1: J015948.7-084926.7
 2: J015949.1-084913.7","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: -","1: -
 2: -","1: CLUSTER
 2: CLUSTER",MACSJ0159.8-0849,0,False,"1: MACSJ0159.8-0849[J015948-084926]
-2: MACSJ0159.8-0849[J015949-084913]",1 (tie),29.953979,-8.822286,https://www.legacysurvey.org/viewer?ra=29.953979&dec=-8.822286&layer=ls-dr10&zoom=16,cutouts_697/group_0587.jpg,,,,,,,,
+2: MACSJ0159.8-0849[J015949-084913]",1 (tie),29.953979,-8.822286,https://www.legacysurvey.org/viewer?ra=29.953979&dec=-8.822286&layer=ls-dr10&zoom=16,cutouts_697/group_0587.jpg,,,,,,,,,
 588,lens or cluster + arcs,2,13.98,"1: J221143.0-034945.0
 2: J221143.9-034943.7","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: A
 2: p","1: 0.397
 2: 0.397","1: CLUSTER
 2: CLUSTER",RXCJ2211.7-0349,0,False,"1: J2211-0349
-2: RXCJ2211.7-0349[J221143-034943]",1,332.931104,-3.828987,https://www.legacysurvey.org/viewer?ra=332.931104&dec=-3.828987&layer=ls-dr10&zoom=16,cutouts_697/group_0588.jpg,,,,,,,,
+2: RXCJ2211.7-0349[J221143-034943]",1,332.931104,-3.828987,https://www.legacysurvey.org/viewer?ra=332.931104&dec=-3.828987&layer=ls-dr10&zoom=16,cutouts_697/group_0588.jpg,,,,,,,,,
 589,only arcs,3,13.99,"1: J001413.0-302245.5
 2: J001413.5-302232.9
 3: J001413.5-302236.3","1: Moustakas_et_al._2012
@@ -671,7 +671,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",Abell2744,0,False,"1: Abell2744[J001413-302245]
 2: Abell2744[J001413-302232]
-3: Abell2744[J001413-302236]",1 (tie),3.555833,-30.377294,https://www.legacysurvey.org/viewer?ra=3.555833&dec=-30.377294&layer=ls-dr10&zoom=16,cutouts_697/group_0589.jpg,,,,,,,,
+3: Abell2744[J001413-302236]",1 (tie),3.555833,-30.377294,https://www.legacysurvey.org/viewer?ra=3.555833&dec=-30.377294&layer=ls-dr10&zoom=16,cutouts_697/group_0589.jpg,,,,,,,,,
 590,only arcs,4,14.32,"1: J224839.6-443050.9
 2: J224839.7-443048.7
 3: J224839.9-443037.2
@@ -690,7 +690,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",RXCJ2248.7-4431,0,False,"1: RXCJ2248.7-4431[J224839-443050]
 2: RXCJ2248.7-4431[J224839-443048]
 3: RXCJ2248.7-4431[J224839-443037]
-4: RXCJ2248.7-4431[J224840-443045]",1 (tie),342.166188,-44.512687,https://www.legacysurvey.org/viewer?ra=342.166188&dec=-44.512687&layer=ls-dr10&zoom=16,cutouts_697/group_0590.jpg,,,,,,,,
+4: RXCJ2248.7-4431[J224840-443045]",1 (tie),342.166188,-44.512687,https://www.legacysurvey.org/viewer?ra=342.166188&dec=-44.512687&layer=ls-dr10&zoom=16,cutouts_697/group_0590.jpg,,,,,,,,,
 591,only arcs,3,14.53,"1: J131506.5+514917.9
 2: J131507.6+514910.1
 3: J131507.7+514909.3","1: Moustakas_et_al._2012
@@ -703,7 +703,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: -
 3: -",Abell1703,0,False,"1: Abell1703[J131506+514917]
 2: Abell1703[J131507+514910]
-3: Abell1703[J131507+514909]",1 (tie),198.780528,51.820132,https://www.legacysurvey.org/viewer?ra=198.780528&dec=51.820132&layer=ls-dr10&zoom=16,cutouts_697/group_0591.jpg,,,,,,,,
+3: Abell1703[J131507+514909]",1 (tie),198.780528,51.820132,https://www.legacysurvey.org/viewer?ra=198.780528&dec=51.820132&layer=ls-dr10&zoom=16,cutouts_697/group_0591.jpg,,,,,,,,,
 592,only arcs,3,14.64,"1: J024014.4-013833.4
 2: J024014.8-013841.5
 3: J024015.3-013839.0","1: Moustakas_et_al._2012
@@ -716,7 +716,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",A370,0,False,"1: A370[J024014-013833]
 2: A370[J024014-013841]
-3: A370[J024015-013839]",1 (tie),40.061986,-1.643894,https://www.legacysurvey.org/viewer?ra=40.061986&dec=-1.643894&layer=ls-dr10&zoom=16,cutouts_697/group_0592.jpg,,,,,,,,
+3: A370[J024015-013839]",1 (tie),40.061986,-1.643894,https://www.legacysurvey.org/viewer?ra=40.061986&dec=-1.643894&layer=ls-dr10&zoom=16,cutouts_697/group_0592.jpg,,,,,,,,,
 593,only arcs,3,14.73,"1: J010259.0-491553.2
 2: J010259.9-491549.5
 3: J010300.1-491603.3","1: Moustakas_et_al._2012
@@ -729,7 +729,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",ACT-CLJ0102-49151,0,False,"1: ACT-CLJ0102-49151[J010259-491553]
 2: ACT-CLJ0102-49151[J010259-491549]
-3: ACT-CLJ0102-49151[J010300-491603]",1 (tie),15.748875,-49.265382,https://www.legacysurvey.org/viewer?ra=15.748875&dec=-49.265382&layer=ls-dr10&zoom=16,cutouts_697/group_0593.jpg,,,,,,,,
+3: ACT-CLJ0102-49151[J010300-491603]",1 (tie),15.748875,-49.265382,https://www.legacysurvey.org/viewer?ra=15.748875&dec=-49.265382&layer=ls-dr10&zoom=16,cutouts_697/group_0593.jpg,,,,,,,,,
 594,only arcs,3,14.75,"1: J001349.3-302158.8
 2: J001350.2-302202.4
 3: J001350.5-302158.7","1: Moustakas_et_al._2012
@@ -742,14 +742,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",Abell2744,0,False,"1: Abell2744[J001349-302158]
 2: Abell2744[J001350-302202]
-3: Abell2744[J001350-302158]",1 (tie),3.458555,-30.366679,https://www.legacysurvey.org/viewer?ra=3.458555&dec=-30.366679&layer=ls-dr10&zoom=16,cutouts_697/group_0594.jpg,,,,,,,,
+3: Abell2744[J001350-302158]",1 (tie),3.458555,-30.366679,https://www.legacysurvey.org/viewer?ra=3.458555&dec=-30.366679&layer=ls-dr10&zoom=16,cutouts_697/group_0594.jpg,,,,,,,,,
 595,only arcs,2,15.14,"1: J064740.6+701456.6
 2: J064740.9+701441.5","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.591
 2: 0.591","1: -
 2: -",MACSJ0647.7+7015,0,False,"1: MACSJ0647.7+7015[J064740+701456]
-2: MACSJ0647.7+7015[J064740+701441]",1 (tie),101.92,70.24696,https://www.legacysurvey.org/viewer?ra=101.92&dec=70.24696&layer=ls-dr10&zoom=16,cutouts_697/group_0595.jpg,,,,,,,,
+2: MACSJ0647.7+7015[J064740+701441]",1 (tie),101.92,70.24696,https://www.legacysurvey.org/viewer?ra=101.92&dec=70.24696&layer=ls-dr10&zoom=16,cutouts_697/group_0595.jpg,,,,,,,,,
 596,only arcs,4,15.23,"1: J221143.4-035012.0
 2: J221143.5-035010.0
 3: J221144.1-035017.5
@@ -768,14 +768,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",RXCJ2211.7-0349,0,False,"1: RXCJ2211.7-0349[J221143-035012]
 2: RXCJ2211.7-0349[J221143-035010]
 3: RXCJ2211.7-0349[J221144-035017]
-4: RXCJ2211.7-0349[J221144-035021]",1 (tie),332.93276,-3.837546,https://www.legacysurvey.org/viewer?ra=332.93276&dec=-3.837546&layer=ls-dr10&zoom=16,cutouts_697/group_0596.jpg,,,,,,,,
+4: RXCJ2211.7-0349[J221144-035021]",1 (tie),332.93276,-3.837546,https://www.legacysurvey.org/viewer?ra=332.93276&dec=-3.837546&layer=ls-dr10&zoom=16,cutouts_697/group_0596.jpg,,,,,,,,,
 597,only arcs,2,15.55,"1: J003214.2+180738.8
 2: J003214.4+180723.4","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",RXCJ0032.1+1808,0,False,"1: RXCJ0032.1+1808[J003214+180738]
-2: RXCJ0032.1+1808[J003214+180723]",1 (tie),8.059688,18.125328,https://www.legacysurvey.org/viewer?ra=8.059688&dec=18.125328&layer=ls-dr10&zoom=16,cutouts_697/group_0597.jpg,,,,,,,,
+2: RXCJ0032.1+1808[J003214+180723]",1 (tie),8.059688,18.125328,https://www.legacysurvey.org/viewer?ra=8.059688&dec=18.125328&layer=ls-dr10&zoom=16,cutouts_697/group_0597.jpg,,,,,,,,,
 598,lens or cluster + arcs,10,15.56,"1: J172335.8+341158.2
 2: J172335.9+341157.5
 3: J172336.1+341158.0
@@ -830,7 +830,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 7: [J172336+341154]
 8: [J172336+341155]
 9: [J172336+341156]
-10: [J172336+341159]",3,260.901134,34.199449,https://www.legacysurvey.org/viewer?ra=260.901134&dec=34.199449&layer=ls-dr10&zoom=16,cutouts_697/group_0598.jpg,,,,,,,,
+10: [J172336+341159]",3,260.901134,34.199449,https://www.legacysurvey.org/viewer?ra=260.901134&dec=34.199449&layer=ls-dr10&zoom=16,cutouts_697/group_0598.jpg,,,,,,,,,
 599,lens or cluster + arcs,12,15.57,"1: J095738.6+050931.7
 2: J095738.6+050933.5
 3: J095738.7+050928.5
@@ -897,7 +897,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 9: [J095739+050939]
 10: [J095739+050924]
 11: [J095739+050925]
-12: [J095739+050932]",8,149.412662,5.158641,https://www.legacysurvey.org/viewer?ra=149.412662&dec=5.158641&layer=ls-dr10&zoom=16,cutouts_697/group_0599.jpg,,,,,,,,
+12: [J095739+050932]",8,149.412662,5.158641,https://www.legacysurvey.org/viewer?ra=149.412662&dec=5.158641&layer=ls-dr10&zoom=16,cutouts_697/group_0599.jpg,,,,,,,,,
 600,only arcs,3,16.12,"1: J114944.2+221832.9
 2: J114944.2+221834.9
 3: J114945.3+221829.7","1: Moustakas_et_al._2012
@@ -910,7 +910,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114944+221832]
 2: MACSJ1149.5+2223[J114944+221834]
-3: MACSJ1149.5+2223[J114945+221829]",2 (tie),177.435736,22.309044,https://www.legacysurvey.org/viewer?ra=177.435736&dec=22.309044&layer=ls-dr10&zoom=16,cutouts_697/group_0600.jpg,,,,,,,,
+3: MACSJ1149.5+2223[J114945+221829]",2 (tie),177.435736,22.309044,https://www.legacysurvey.org/viewer?ra=177.435736&dec=22.309044&layer=ls-dr10&zoom=16,cutouts_697/group_0600.jpg,,,,,,,,,
 601,lens or cluster + arcs,7,16.41,"1: J065831.3-555636.2
 2: J065831.5-555632.8
 3: J065831.8-555643.2
@@ -947,7 +947,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: Bulletcluster[J065831-555630]
 5: DESJ0658-5556
 6: Bulletcluster[J065832-555634]
-7: Bulletcluster[J065832-555630]",5,104.633336,-55.943001,https://www.legacysurvey.org/viewer?ra=104.633336&dec=-55.943001&layer=ls-dr10&zoom=16,cutouts_697/group_0601.jpg,,,,,,,,
+7: Bulletcluster[J065832-555630]",5,104.633336,-55.943001,https://www.legacysurvey.org/viewer?ra=104.633336&dec=-55.943001&layer=ls-dr10&zoom=16,cutouts_697/group_0601.jpg,,,,,,,,,
 602,lens or cluster + arcs,6,16.49,"1: J160409.8+224422.3
 2: J160410.0+224414.0
 3: J160410.0+224416.6
@@ -978,35 +978,35 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: J1604+2244
 4: [J160410+224416]
 5: [J160410+224421]
-6: [J160410+224410]",3,241.042389,22.738043,https://www.legacysurvey.org/viewer?ra=241.042389&dec=22.738043&layer=ls-dr10&zoom=16,cutouts_697/group_0602.jpg,,,,,,,,
+6: [J160410+224410]",3,241.042389,22.738043,https://www.legacysurvey.org/viewer?ra=241.042389&dec=22.738043&layer=ls-dr10&zoom=16,cutouts_697/group_0602.jpg,,,,,,,,,
 603,only arcs,2,16.79,"1: J071725.8+374344.8
 2: J071727.0+374352.9","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.546
 2: 0.546","1: -
 2: -",MACSJ0717.5+3745,0,False,"1: MACSJ0717.5+3745[J071725+374344]
-2: MACSJ0717.5+3745[J071727+374352]",1 (tie),109.360084,37.730256,https://www.legacysurvey.org/viewer?ra=109.360084&dec=37.730256&layer=ls-dr10&zoom=16,cutouts_697/group_0603.jpg,,,,,,,,
+2: MACSJ0717.5+3745[J071727+374352]",1 (tie),109.360084,37.730256,https://www.legacysurvey.org/viewer?ra=109.360084&dec=37.730256&layer=ls-dr10&zoom=16,cutouts_697/group_0603.jpg,,,,,,,,,
 604,only arcs,2,17.28,"1: J224847.8-443048.2
 2: J224849.2-443055.8","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.351
 2: 0.351","1: CLUSTER
 2: CLUSTER",RXCJ2248.7-4431,0,False,"1: RXCJ2248.7-4431[J224847-443048]
-2: RXCJ2248.7-4431[J224849-443055]/RXCJ2248.7-4431[J224849+443055]",1 (tie),342.202312,-44.514449,https://www.legacysurvey.org/viewer?ra=342.202312&dec=-44.514449&layer=ls-dr10&zoom=16,cutouts_697/group_0604.jpg,,,,,,,,
+2: RXCJ2248.7-4431[J224849-443055]/RXCJ2248.7-4431[J224849+443055]",1 (tie),342.202312,-44.514449,https://www.legacysurvey.org/viewer?ra=342.202312&dec=-44.514449&layer=ls-dr10&zoom=16,cutouts_697/group_0604.jpg,,,,,,,,,
 605,only arcs,2,17.74,"1: J041633.1-240757.1
 2: J041634.4-240801.8","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.396
 2: 0.396","1: CLUSTER
 2: CLUSTER",MACSJ0416.1-2403,0,False,"1: MACSJ0416.1−2403[J041633-240757]
-2: MACSJ0416.1−2403[J041634-240801]",1 (tie),64.140771,-24.133186,https://www.legacysurvey.org/viewer?ra=64.140771&dec=-24.133186&layer=ls-dr10&zoom=16,cutouts_697/group_0605.jpg,,,,,,,,
+2: MACSJ0416.1−2403[J041634-240801]",1 (tie),64.140771,-24.133186,https://www.legacysurvey.org/viewer?ra=64.140771&dec=-24.133186&layer=ls-dr10&zoom=16,cutouts_697/group_0605.jpg,,,,,,,,,
 606,only arcs,2,18.07,"1: J221145.6-034926.6
 2: J221145.7-034944.4","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: p
 2: p","1: 0.397
 2: 0.397","1: CLUSTER
 2: CLUSTER",RXCJ2211.7-0349,0,False,"1: RXCJ2211.7-0349[J221145-034926]
-2: RXCJ2211.7-0349[J221145-034944]",1 (tie),332.940416,-3.826536,https://www.legacysurvey.org/viewer?ra=332.940416&dec=-3.826536&layer=ls-dr10&zoom=16,cutouts_697/group_0606.jpg,,,,,,,,
+2: RXCJ2211.7-0349[J221145-034944]",1 (tie),332.940416,-3.826536,https://www.legacysurvey.org/viewer?ra=332.940416&dec=-3.826536&layer=ls-dr10&zoom=16,cutouts_697/group_0606.jpg,,,,,,,,,
 607,lens or cluster + arcs,8,18.28,"1: J024524.0-530147.3
 2: J024524.1-530144.3
 3: J024524.1-530150.0
@@ -1049,7 +1049,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: AbellS295[J024524-530142]/AbellS295[J024524-530143]
 6: DESJ0245-5301/J0245-5301
 7: AbellS295[J024525-530135]
-8: AbellS295[J024525-530137]/AbellS295[J024525-530136]",6,41.352116,-53.02894,https://www.legacysurvey.org/viewer?ra=41.352116&dec=-53.02894&layer=ls-dr10&zoom=16,cutouts_697/group_0607.jpg,,,,,,,,
+8: AbellS295[J024525-530137]/AbellS295[J024525-530136]",6,41.352116,-53.02894,https://www.legacysurvey.org/viewer?ra=41.352116&dec=-53.02894&layer=ls-dr10&zoom=16,cutouts_697/group_0607.jpg,,,,,,,,,
 608,only arcs,4,18.48,"1: J114935.5+221830.9
 2: J114935.9+221844.0
 3: J114936.1+221843.2
@@ -1068,14 +1068,14 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114935+221830]
 2: MACSJ1149.5+2223[J114935+221844]
 3: MACSJ1149.5+2223[J114936+221843]
-4: MACSJ1149.5+2223[J114936+221847]",2 (tie),177.399688,22.311504,https://www.legacysurvey.org/viewer?ra=177.399688&dec=22.311504&layer=ls-dr10&zoom=16,cutouts_697/group_0608.jpg,,,,,,,,
+4: MACSJ1149.5+2223[J114936+221847]",2 (tie),177.399688,22.311504,https://www.legacysurvey.org/viewer?ra=177.399688&dec=22.311504&layer=ls-dr10&zoom=16,cutouts_697/group_0608.jpg,,,,,,,,,
 609,only arcs,2,18.67,"1: J114938.9+222341.8
 2: J114940.2+222338.2","1: Moustakas_et_al._2012
 2: Moustakas_et_al._2012","1: -
 2: -","1: 0.544
 2: 0.544","1: CLUSTER
 2: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114938+222341]
-2: MACSJ1149.5+2223[J114940+222338]",1 (tie),177.415,22.394457,https://www.legacysurvey.org/viewer?ra=177.415&dec=22.394457&layer=ls-dr10&zoom=16,cutouts_697/group_0609.jpg,,,,,,,,
+2: MACSJ1149.5+2223[J114940+222338]",1 (tie),177.415,22.394457,https://www.legacysurvey.org/viewer?ra=177.415&dec=22.394457&layer=ls-dr10&zoom=16,cutouts_697/group_0609.jpg,,,,,,,,,
 610,only arcs,3,18.8,"1: J071741.9+374634.7
 2: J071742.4+374640.7
 3: J071742.6+374651.0","1: Moustakas_et_al._2012
@@ -1088,7 +1088,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ0717.5+3745,0,False,"1: MACSJ0717.5+3745[J071741+374634]
 2: MACSJ0717.5+3745[J071742+374640]
-3: MACSJ0717.5+3745[J071742+374651]",1 (tie),109.426458,37.778387,https://www.legacysurvey.org/viewer?ra=109.426458&dec=37.778387&layer=ls-dr10&zoom=16,cutouts_697/group_0610.jpg,,,,,,,,
+3: MACSJ0717.5+3745[J071742+374651]",1 (tie),109.426458,37.778387,https://www.legacysurvey.org/viewer?ra=109.426458&dec=37.778387&layer=ls-dr10&zoom=16,cutouts_697/group_0610.jpg,,,,,,,,,
 611,only arcs,4,18.93,"1: J111550.8+013018.8
 2: J111551.0+013023.6
 3: J111551.4+013026.0
@@ -1107,7 +1107,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",,4,False,"1: [J111550+013018]
 2: [J111551+013023]
 3: [J111551+013026]
-4: [J111552+013024]",1 (tie),168.963927,1.50648,https://www.legacysurvey.org/viewer?ra=168.963927&dec=1.50648&layer=ls-dr10&zoom=16,cutouts_697/group_0611.jpg,,,,,,,,
+4: [J111552+013024]",1 (tie),168.963927,1.50648,https://www.legacysurvey.org/viewer?ra=168.963927&dec=1.50648&layer=ls-dr10&zoom=16,cutouts_697/group_0611.jpg,,,,,,,,,
 612,only arcs,4,19.04,"1: J140103.2+025217.0
 2: J140103.3+025209.4
 3: J140103.7+025214.1
@@ -1126,7 +1126,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",Abell1835,0,False,"1: Abell1835[J140103+025217]
 2: Abell1835[J140103+025209]
 3: Abell1835[J140103+025214]
-4: Abell1835[J140103+025226]",1 (tie),210.264875,2.87137,https://www.legacysurvey.org/viewer?ra=210.264875&dec=2.87137&layer=ls-dr10&zoom=16,cutouts_697/group_0612.jpg,,,,,,,,
+4: Abell1835[J140103+025226]",1 (tie),210.264875,2.87137,https://www.legacysurvey.org/viewer?ra=210.264875&dec=2.87137&layer=ls-dr10&zoom=16,cutouts_697/group_0612.jpg,,,,,,,,,
 613,lens or cluster + arcs,4,19.12,"1: J023956.5-013416.6
 2: J023956.5-013426.4
 3: J023957.1-013413.0
@@ -1145,7 +1145,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",A370,0,False,"1: A370[J023956-013416]
 2: DESI-039.9857-01.5740
 3: A370[J023957-013413]
-4: A370[J023957-013416]",2,39.987466,-1.571708,https://www.legacysurvey.org/viewer?ra=39.987466&dec=-1.571708&layer=ls-dr10&zoom=16,cutouts_697/group_0613.jpg,,,,,,,,
+4: A370[J023957-013416]",2,39.987466,-1.571708,https://www.legacysurvey.org/viewer?ra=39.987466&dec=-1.571708&layer=ls-dr10&zoom=16,cutouts_697/group_0613.jpg,,,,,,,,,
 614,only arcs,6,19.22,"1: J001356.1-302349.7
 2: J001356.8-302358.4
 3: J001356.9-302351.4
@@ -1176,7 +1176,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: Abell2744[J001356-302351]
 4: Abell2744[J001357-302340]
 5: Abell2744[J001357-302346]
-6: Abell2744[J001357-302358]",1 (tie),3.48757,-30.397448,https://www.legacysurvey.org/viewer?ra=3.48757&dec=-30.397448&layer=ls-dr10&zoom=16,cutouts_697/group_0614.jpg,,,,,,,,
+6: Abell2744[J001357-302358]",1 (tie),3.48757,-30.397448,https://www.legacysurvey.org/viewer?ra=3.48757&dec=-30.397448&layer=ls-dr10&zoom=16,cutouts_697/group_0614.jpg,,,,,,,,,
 615,lens or cluster + arcs,5,19.52,"1: J172009.0+263736.9
 2: J172010.0+263732.2
 3: J172010.1+263726.9
@@ -1201,7 +1201,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: J1720+2637/RX J1720
 3: RXJ1720c[J172010+263726]
 4: RXJ1720c[J172010+263734]
-5: RXJ1720c[J172010+263727]",2,260.041614,26.625435,https://www.legacysurvey.org/viewer?ra=260.041614&dec=26.625435&layer=ls-dr10&zoom=16,cutouts_697/group_0615.jpg,,,,,,,,
+5: RXJ1720c[J172010+263727]",2,260.041614,26.625435,https://www.legacysurvey.org/viewer?ra=260.041614&dec=26.625435&layer=ls-dr10&zoom=16,cutouts_697/group_0615.jpg,,,,,,,,,
 616,lens or cluster + arcs,3,19.61,"1: J055324.9-334152.6
 2: J055326.2-334157.6
 3: J055326.5-334151.6","1: Moustakas_et_al._2012
@@ -1214,7 +1214,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ0553.4-3342,0,False,"1: J0553-3341
 2: MACSJ0553.4−3342[J055326-334157]
-3: MACSJ0553.4−3342[J055326-334151]",1,88.357972,-33.698334,https://www.legacysurvey.org/viewer?ra=88.357972&dec=-33.698334&layer=ls-dr10&zoom=16,cutouts_697/group_0616.jpg,,,,,,,,
+3: MACSJ0553.4−3342[J055326-334151]",1,88.357972,-33.698334,https://www.legacysurvey.org/viewer?ra=88.357972&dec=-33.698334&layer=ls-dr10&zoom=16,cutouts_697/group_0616.jpg,,,,,,,,,
 617,only arcs,4,19.66,"1: J091757.4+514329.5
 2: J091757.4+514346.7
 3: J091758.8+514340.9
@@ -1233,7 +1233,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",Abell773,0,False,"1: Abell773[J091757+514329]
 2: Abell773[J091757+514346]
 3: Abell773[J091758+514340]
-4: Abell773[J091758+514344]",1 (tie),139.492198,51.72789,https://www.legacysurvey.org/viewer?ra=139.492198&dec=51.72789&layer=ls-dr10&zoom=16,cutouts_697/group_0617.jpg,,,,,,,,
+4: Abell773[J091758+514344]",1 (tie),139.492198,51.72789,https://www.legacysurvey.org/viewer?ra=139.492198&dec=51.72789&layer=ls-dr10&zoom=16,cutouts_697/group_0617.jpg,,,,,,,,,
 618,only arcs,5,19.85,"1: J024011.0-013812.9
 2: J024011.1-013815.2
 3: J024011.1-013829.4
@@ -1258,7 +1258,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: A370[J024011-013815]
 3: A370[J024011-013829]
 4: A370[J024011-013821]
-5: A370[J024011-013826]/A370[J024011-013827]",1 (tie),40.047671,-1.639233,https://www.legacysurvey.org/viewer?ra=40.047671&dec=-1.639233&layer=ls-dr10&zoom=16,cutouts_697/group_0618.jpg,,,,,,,,
+5: A370[J024011-013826]/A370[J024011-013827]",1 (tie),40.047671,-1.639233,https://www.legacysurvey.org/viewer?ra=40.047671&dec=-1.639233&layer=ls-dr10&zoom=16,cutouts_697/group_0618.jpg,,,,,,,,,
 619,lens or cluster + arcs,4,19.96,"1: J060008.5-200812.5
 2: J060009.1-200826.4
 3: J060009.5-200811.0
@@ -1277,7 +1277,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",MACSJ0600.1-2008,0,False,"1: MACSJ0600.1-2008[J060008-200812]
 2: MACSJ0600.1-2008[J060009-200826]
 3: MACSJ0600.1-2008[J060009-200811]/MACSJ0600.1-2008[J060009-200810]
-4: J0600-2008",4,90.038609,-20.137428,https://www.legacysurvey.org/viewer?ra=90.038609&dec=-20.137428&layer=ls-dr10&zoom=16,cutouts_697/group_0619.jpg,,,,,,,,
+4: J0600-2008",4,90.038609,-20.137428,https://www.legacysurvey.org/viewer?ra=90.038609&dec=-20.137428&layer=ls-dr10&zoom=16,cutouts_697/group_0619.jpg,,,,,,,,,
 620,only arcs,3,20.06,"1: J114940.4+222420.5
 2: J114940.4+222422.9
 3: J114940.7+222403.3","1: Moustakas_et_al._2012
@@ -1290,7 +1290,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114940+222420]
 2: MACSJ1149.5+2223[J114940+222423]/MACSJ1149.5+2223[J114940+222422]
-3: MACSJ1149.5+2223[J114940+222403]",1 (tie),177.418986,22.40434,https://www.legacysurvey.org/viewer?ra=177.418986&dec=22.40434&layer=ls-dr10&zoom=16,cutouts_697/group_0620.jpg,,,,,,,,
+3: MACSJ1149.5+2223[J114940+222403]",1 (tie),177.418986,22.40434,https://www.legacysurvey.org/viewer?ra=177.418986&dec=22.40434&layer=ls-dr10&zoom=16,cutouts_697/group_0620.jpg,,,,,,,,,
 621,lens or cluster + arcs,11,20.28,"1: J152252.1+253521.0
 2: J152252.2+253519.9
 3: J152252.3+253530.8
@@ -1351,7 +1351,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 8: J1522+2535
 9: [J152253+253526]
 10: [J152253+253536]
-11: [J152253+253534]",6,230.719776,25.591317,https://www.legacysurvey.org/viewer?ra=230.719776&dec=25.591317&layer=ls-dr10&zoom=16,cutouts_697/group_0621.jpg,,,,,,,,
+11: [J152253+253534]",6,230.719776,25.591317,https://www.legacysurvey.org/viewer?ra=230.719776&dec=25.591317&layer=ls-dr10&zoom=16,cutouts_697/group_0621.jpg,,,,,,,,,
 622,only arcs,3,20.72,"1: J071713.1+375027.7
 2: J071714.1+375037.8
 3: J071714.8+375032.6","1: Moustakas_et_al._2012
@@ -1364,7 +1364,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ0717.5+3745,0,False,"1: MACSJ0717.5+3745[J071713+375027]
 2: MACSJ0717.5+3745[J071714+375037]
-3: MACSJ0717.5+3745[J071714+375032]",1 (tie),109.308597,37.842425,https://www.legacysurvey.org/viewer?ra=109.308597&dec=37.842425&layer=ls-dr10&zoom=16,cutouts_697/group_0622.jpg,,,,,,,,
+3: MACSJ0717.5+3745[J071714+375032]",1 (tie),109.308597,37.842425,https://www.legacysurvey.org/viewer?ra=109.308597&dec=37.842425&layer=ls-dr10&zoom=16,cutouts_697/group_0622.jpg,,,,,,,,,
 623,lens or cluster + arcs,18,21.13,"1: J115159.6+331339.2
 2: J115159.6+331345.4
 3: J115159.6+331346.4
@@ -1467,7 +1467,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 15: [J115200+331333]
 16: [J115200+331341]
 17: [J115201+331346]
-18: [J115201+331348]",11,178.000841,33.228283,https://www.legacysurvey.org/viewer?ra=178.000841&dec=33.228283&layer=ls-dr10&zoom=16,cutouts_697/group_0623.jpg,,,,,,,,
+18: [J115201+331348]",11,178.000841,33.228283,https://www.legacysurvey.org/viewer?ra=178.000841&dec=33.228283&layer=ls-dr10&zoom=16,cutouts_697/group_0623.jpg,,,,,,,,,
 624,only arcs,4,21.3,"1: J024009.4-013727.3
 2: J024009.5-013726.1
 3: J024009.6-013725.4
@@ -1486,7 +1486,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",A370,0,False,"1: A370[J024009-013727]
 2: A370[J024009-013726]
 3: A370[J024009-013725]
-4: A370[J024009-013746]",1 (tie),40.039802,-1.625395,https://www.legacysurvey.org/viewer?ra=40.039802&dec=-1.625395&layer=ls-dr10&zoom=16,cutouts_697/group_0624.jpg,,,,,,,,
+4: A370[J024009-013746]",1 (tie),40.039802,-1.625395,https://www.legacysurvey.org/viewer?ra=40.039802&dec=-1.625395&layer=ls-dr10&zoom=16,cutouts_697/group_0624.jpg,,,,,,,,,
 625,lens or cluster + arcs,15,21.85,"1: J133559.7-033124.3
 2: J133559.7-033138.8
 3: J133559.8-033118.9
@@ -1571,7 +1571,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 12: [J133600-033127]
 13: [J133600-033131]
 14: [J133600-033135]
-15: [J133600-033124]",6,204.000799,-3.525364,https://www.legacysurvey.org/viewer?ra=204.000799&dec=-3.525364&layer=ls-dr10&zoom=16,cutouts_697/group_0625.jpg,,,,,,,,
+15: [J133600-033124]",6,204.000799,-3.525364,https://www.legacysurvey.org/viewer?ra=204.000799&dec=-3.525364&layer=ls-dr10&zoom=16,cutouts_697/group_0625.jpg,,,,,,,,,
 626,lens or cluster + arcs,10,22.2,"1: J120735.2+525452.2
 2: J120735.5+525450.5
 3: J120735.9+525459.2
@@ -1626,7 +1626,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 7: DESI-181.9031+52.9176
 8: [J120736+525507]
 9: [J120736+525506]
-10: [J120737+525506]",3,181.901378,52.917616,https://www.legacysurvey.org/viewer?ra=181.901378&dec=52.917616&layer=ls-dr10&zoom=16,cutouts_697/group_0626.jpg,,,,,,,,
+10: [J120737+525506]",3,181.901378,52.917616,https://www.legacysurvey.org/viewer?ra=181.901378&dec=52.917616&layer=ls-dr10&zoom=16,cutouts_697/group_0626.jpg,,,,,,,,,
 627,lens or cluster + arcs,8,22.86,"1: J001424.8-302256.1
 2: J001424.8-302259.5
 3: J001425.0-302249.6
@@ -1669,7 +1669,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: Abell2744[J001425-302311]
 6: Abell2744[J001425-302251]
 7: Abell2744[J001426-302307]
-8: ACSJ001426.26-302255.9/ACS J001426.26-302255.9",8,3.605927,-30.382816,https://www.legacysurvey.org/viewer?ra=3.605927&dec=-30.382816&layer=ls-dr10&zoom=16,cutouts_697/group_0627.jpg,,,,,,,,
+8: ACSJ001426.26-302255.9/ACS J001426.26-302255.9",8,3.605927,-30.382816,https://www.legacysurvey.org/viewer?ra=3.605927&dec=-30.382816&layer=ls-dr10&zoom=16,cutouts_697/group_0627.jpg,,,,,,,,,
 628,only arcs,4,23.19,"1: J071731.6+374321.3
 2: J071731.7+374333.7
 3: J071732.4+374319.6
@@ -1688,7 +1688,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",MACSJ0717.5+3745,0,False,"1: MACSJ0717.5+3745[J071731+374321]
 2: MACSJ0717.5+3745[J071731+374333]
 3: MACSJ0717.5+3745[J071732+374319]
-4: MACSJ0717.5+3745[J071733+374329]",1 (tie),109.384573,37.723907,https://www.legacysurvey.org/viewer?ra=109.384573&dec=37.723907&layer=ls-dr10&zoom=16,cutouts_697/group_0628.jpg,,,,,,,,
+4: MACSJ0717.5+3745[J071733+374329]",1 (tie),109.384573,37.723907,https://www.legacysurvey.org/viewer?ra=109.384573&dec=37.723907&layer=ls-dr10&zoom=16,cutouts_697/group_0628.jpg,,,,,,,,,
 629,only arcs,3,23.92,"1: J091540.1+382636.7
 2: J091541.0+382653.4
 3: J091541.1+382657.5","1: Moustakas_et_al._2012
@@ -1701,7 +1701,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",,3,False,"1: [J091540+382636]
 2: [J091541+382653]
-3: [J091541+382657]",1 (tie),138.919792,38.447016,https://www.legacysurvey.org/viewer?ra=138.919792&dec=38.447016&layer=ls-dr10&zoom=16,cutouts_697/group_0629.jpg,,,,,,,,
+3: [J091541+382657]",1 (tie),138.919792,38.447016,https://www.legacysurvey.org/viewer?ra=138.919792&dec=38.447016&layer=ls-dr10&zoom=16,cutouts_697/group_0629.jpg,,,,,,,,,
 630,lens or cluster + arcs,5,24.14,"1: J145559.9+570206.0
 2: J145600.5+570229.6
 3: J145600.6+570226.9
@@ -1726,7 +1726,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: [J145600+570229]
 3: [J145600+570226]
 4: [J145600+570228]
-5: SDSSJ1456+5702",5,224.00215,57.03951,https://www.legacysurvey.org/viewer?ra=224.00215&dec=57.03951&layer=ls-dr10&zoom=16,cutouts_697/group_0630.jpg,,,,,,,,
+5: SDSSJ1456+5702",5,224.00215,57.03951,https://www.legacysurvey.org/viewer?ra=224.00215&dec=57.03951&layer=ls-dr10&zoom=16,cutouts_697/group_0630.jpg,,,,,,,,,
 631,lens or cluster + arcs,9,25.59,"1: J095248.1+515251.1
 2: J095248.2+515256.3
 3: J095249.0+515305.2
@@ -1775,7 +1775,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 6: Z2701b[J095249+515243]
 7: Z2701b[J095250+515308]
 8: Z2701b[J095250+515300]
-9: Z2701b[J095250+515302]",4,148.206132,51.8832,https://www.legacysurvey.org/viewer?ra=148.206132&dec=51.8832&layer=ls-dr10&zoom=16,cutouts_697/group_0631.jpg,,,,,,,,
+9: Z2701b[J095250+515302]",4,148.206132,51.8832,https://www.legacysurvey.org/viewer?ra=148.206132&dec=51.8832&layer=ls-dr10&zoom=16,cutouts_697/group_0631.jpg,,,,,,,,,
 632,lens or cluster + arcs,19,25.71,"1: J094052.9+074419.6
 2: J094052.9+074424.2
 3: J094052.9+074432.2
@@ -1884,7 +1884,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 16: MACS0940[J094054+074424]
 17: MACS0940[J094054+074434]
 18: MACS0940[J094054+074429]
-19: MACS0940[J094054+074428]",2 (tie),145.223498,7.740357,https://www.legacysurvey.org/viewer?ra=145.223498&dec=7.740357&layer=ls-dr10&zoom=16,cutouts_697/group_0632.jpg,,,,,,,,
+19: MACS0940[J094054+074428]",2 (tie),145.223498,7.740357,https://www.legacysurvey.org/viewer?ra=145.223498&dec=7.740357&layer=ls-dr10&zoom=16,cutouts_697/group_0632.jpg,,,,,,,,,
 633,only arcs,7,26.14,"1: J024533.0-530254.4
 2: J024533.4-530248.0
 3: J024534.4-530240.8
@@ -1921,7 +1921,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: AbellS295[J024534-530239]
 5: AbellS295[J024534-530241]
 6: AbellS295[J024534-530305]
-7: AbellS295[J024535-530304]",1 (tie),41.393137,-53.047416,https://www.legacysurvey.org/viewer?ra=41.393137&dec=-53.047416&layer=ls-dr10&zoom=16,cutouts_697/group_0633.jpg,,,,,,,,
+7: AbellS295[J024535-530304]",1 (tie),41.393137,-53.047416,https://www.legacysurvey.org/viewer?ra=41.393137&dec=-53.047416&layer=ls-dr10&zoom=16,cutouts_697/group_0633.jpg,,,,,,,,,
 634,lens or cluster + arcs,9,26.23,"1: J224319.8-093530.9
 2: J224320.1-093525.5
 3: J224320.5-093524.4
@@ -1970,7 +1970,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 6: [J224320-093521]
 7: [J224321-093522]
 8: [J224321-093524]
-9: [J224321-093520]",1,340.836454,-9.589938,https://www.legacysurvey.org/viewer?ra=340.836454&dec=-9.589938&layer=ls-dr10&zoom=16,cutouts_697/group_0634.jpg,,,,,,,,
+9: [J224321-093520]",1,340.836454,-9.589938,https://www.legacysurvey.org/viewer?ra=340.836454&dec=-9.589938&layer=ls-dr10&zoom=16,cutouts_697/group_0634.jpg,,,,,,,,,
 635,only arcs,4,26.46,"1: J015950.7-085021.6
 2: J015950.8-084955.2
 3: J015950.8-085018.7
@@ -1989,7 +1989,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",MACSJ0159.8-0849,0,False,"1: MACSJ0159.8-0849[J015950-085021]
 2: MACSJ0159.8-0849[J015950-084955]
 3: MACSJ0159.8-0849[J015950-085018]
-4: MACSJ0159.8-0849[J015950-084959]",1 (tie),29.961896,-8.835743,https://www.legacysurvey.org/viewer?ra=29.961896&dec=-8.835743&layer=ls-dr10&zoom=16,cutouts_697/group_0635.jpg,,,,,,,,
+4: MACSJ0159.8-0849[J015950-084959]",1 (tie),29.961896,-8.835743,https://www.legacysurvey.org/viewer?ra=29.961896&dec=-8.835743&layer=ls-dr10&zoom=16,cutouts_697/group_0635.jpg,,,,,,,,,
 636,only arcs,4,27.96,"1: J131458.3+514957.7
 2: J131459.4+515000.8
 3: J131501.0+515004.3
@@ -2008,7 +2008,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: -",Abell1703,0,False,"1: Abell1703[J131458+514957]
 2: Abell1703[J131459+515000]
 3: Abell1703[J131501+515004]
-4: Abell1703[J131501+515006]",1 (tie),198.750094,51.833957,https://www.legacysurvey.org/viewer?ra=198.750094&dec=51.833957&layer=ls-dr10&zoom=16,cutouts_697/group_0636.jpg,,,,,,,,
+4: Abell1703[J131501+515006]",1 (tie),198.750094,51.833957,https://www.legacysurvey.org/viewer?ra=198.750094&dec=51.833957&layer=ls-dr10&zoom=16,cutouts_697/group_0636.jpg,,,,,,,,,
 637,only arcs,6,28.3,"1: J002527.1-122221.6
 2: J002527.1-122233.8
 3: J002527.5-122223.4
@@ -2039,7 +2039,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: MACSJ0025.4-1222[J002527-122223]
 4: MACSJ0025.4-1222[J002527-122211]
 5: MACSJ0025.4-1222[J002527-122239]
-6: MACSJ0025.4-1222[J002528-122222]/MACSJ0025.4-1222[J002528-122223]",1 (tie),6.365063,-12.37372,https://www.legacysurvey.org/viewer?ra=6.365063&dec=-12.37372&layer=ls-dr10&zoom=16,cutouts_697/group_0637.jpg,,,,,,,,
+6: MACSJ0025.4-1222[J002528-122222]/MACSJ0025.4-1222[J002528-122223]",1 (tie),6.365063,-12.37372,https://www.legacysurvey.org/viewer?ra=6.365063&dec=-12.37372&layer=ls-dr10&zoom=16,cutouts_697/group_0637.jpg,,,,,,,,,
 638,lens or cluster + arcs,11,28.39,"1: J092804.0+203134.5
 2: J092804.5+203137.7
 3: J092804.5+203145.1
@@ -2100,7 +2100,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 8: [J092805+203144]
 9: [J092805+203134]
 10: [J092805+203135]
-11: J0928+2031/[J092806+203109]",11,142.021002,20.526952,https://www.legacysurvey.org/viewer?ra=142.021002&dec=20.526952&layer=ls-dr10&zoom=16,cutouts_697/group_0638.jpg,,,,,,,,
+11: J0928+2031/[J092806+203109]",11,142.021002,20.526952,https://www.legacysurvey.org/viewer?ra=142.021002&dec=20.526952&layer=ls-dr10&zoom=16,cutouts_697/group_0638.jpg,,,,,,,,,
 639,lens or cluster + arcs,4,28.52,"1: J060004.4-200714.9
 2: J060005.1-200713.8
 3: J060005.5-200720.8
@@ -2119,7 +2119,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CLUSTER",MACSJ0600.1-2008,0,False,"1: MACSJ0600.1-2008[J060004-200714]
 2: MACSJ0600.1-2008[J060005-200713]
 3: MACSJ0600.1-2008[J060005-200720]
-4: J0600-2007",4,90.022614,-20.12101,https://www.legacysurvey.org/viewer?ra=90.022614&dec=-20.12101&layer=ls-dr10&zoom=16,cutouts_697/group_0639.jpg,,,,,,,,
+4: J0600-2007",4,90.022614,-20.12101,https://www.legacysurvey.org/viewer?ra=90.022614&dec=-20.12101&layer=ls-dr10&zoom=16,cutouts_697/group_0639.jpg,,,,,,,,,
 640,only arcs,3,29.72,"1: J114939.9+222312.3
 2: J114940.8+222319.2
 3: J114942.0+222315.5","1: Moustakas_et_al._2012
@@ -2132,7 +2132,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: CLUSTER
 3: CLUSTER",MACSJ1149.5+2223,0,False,"1: MACSJ1149.5+2223[J114939+222312]
 2: MACSJ1149.5+2223[J114940+222319]
-3: MACSJ1149.5+2223[J114942+222315]",1 (tie),177.420541,22.387689,https://www.legacysurvey.org/viewer?ra=177.420541&dec=22.387689&layer=ls-dr10&zoom=16,cutouts_697/group_0640.jpg,,,,,,,,
+3: MACSJ1149.5+2223[J114942+222315]",1 (tie),177.420541,22.387689,https://www.legacysurvey.org/viewer?ra=177.420541&dec=22.387689&layer=ls-dr10&zoom=16,cutouts_697/group_0640.jpg,,,,,,,,,
 641,lens or cluster + arcs,10,29.79,"1: J084256.6+362156.4
 2: J084256.9+362146.6
 3: J084257.1+362147.3
@@ -2187,7 +2187,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 7: Abell697[J084257+362148]
 8: Abell697[J084258+362155]
 9: Abell697[J084258+362206]
-10: Abell697[J084258+362159]",6,130.740567,36.365491,https://www.legacysurvey.org/viewer?ra=130.740567&dec=36.365491&layer=ls-dr10&zoom=16,cutouts_697/group_0641.jpg,,,,,,,,
+10: Abell697[J084258+362159]",6,130.740567,36.365491,https://www.legacysurvey.org/viewer?ra=130.740567&dec=36.365491&layer=ls-dr10&zoom=16,cutouts_697/group_0641.jpg,,,,,,,,,
 642,lens or cluster + arcs,8,29.92,"1: J095239.5+343435.4
 2: J095239.9+343442.3
 3: J095240.2+343438.4
@@ -2230,7 +2230,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: [J095240+343439]
 6: [J095240+343451]/[J095240+343452]
 7: [J095240+343442]
-8: [J095241+343458]",4,148.16819,34.578971,https://www.legacysurvey.org/viewer?ra=148.16819&dec=34.578971&layer=ls-dr10&zoom=16,cutouts_697/group_0642.jpg,,,,,,,,
+8: [J095241+343458]",4,148.16819,34.578971,https://www.legacysurvey.org/viewer?ra=148.16819&dec=34.578971&layer=ls-dr10&zoom=16,cutouts_697/group_0642.jpg,,,,,,,,,
 643,only arcs,5,31.7,"1: J001351.8-302339.8
 2: J001352.2-302348.8
 3: J001352.9-302402.1
@@ -2255,7 +2255,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: Abell2744[J001352-302348]
 3: Abell2744[J001352-302402]
 4: Abell2744[J001353-302401]
-5: Abell2744[J001353-302351]",1 (tie),3.470358,-30.398017,https://www.legacysurvey.org/viewer?ra=3.470358&dec=-30.398017&layer=ls-dr10&zoom=16,cutouts_697/group_0643.jpg,,,,,,,,
+5: Abell2744[J001353-302351]",1 (tie),3.470358,-30.398017,https://www.legacysurvey.org/viewer?ra=3.470358&dec=-30.398017&layer=ls-dr10&zoom=16,cutouts_697/group_0643.jpg,,,,,,,,,
 644,only arcs,5,31.77,"1: J140058.5+025239.1
 2: J140058.6+025241.3
 3: J140058.7+025219.7
@@ -2280,7 +2280,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: Abell1835[J140058+025241]
 3: Abell1835[J140058+025219]
 4: Abell1835[J140059+025211]
-5: Abell1835[J140059+025218]",1 (tie),210.245717,2.873895,https://www.legacysurvey.org/viewer?ra=210.245717&dec=2.873895&layer=ls-dr10&zoom=16,cutouts_697/group_0644.jpg,,,,,,,,
+5: Abell1835[J140059+025218]",1 (tie),210.245717,2.873895,https://www.legacysurvey.org/viewer?ra=210.245717&dec=2.873895&layer=ls-dr10&zoom=16,cutouts_697/group_0644.jpg,,,,,,,,,
 645,only arcs,6,32.06,"1: J024015.1-013744.9
 2: J024015.5-013755.8
 3: J024016.2-013804.3
@@ -2311,7 +2311,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: A370[J024016-013804]
 4: A370[J024016-013732]
 5: A370[J024016-013740]
-6: A370[J024016-013747]",1 (tie),40.066701,-1.629908,https://www.legacysurvey.org/viewer?ra=40.066701&dec=-1.629908&layer=ls-dr10&zoom=16,cutouts_697/group_0645.jpg,,,,,,,,
+6: A370[J024016-013747]",1 (tie),40.066701,-1.629908,https://www.legacysurvey.org/viewer?ra=40.066701&dec=-1.629908&layer=ls-dr10&zoom=16,cutouts_697/group_0645.jpg,,,,,,,,,
 646,only arcs,7,32.36,"1: J071721.5+374936.9
 2: J071722.0+374946.5
 3: J071722.5+374945.2
@@ -2348,7 +2348,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: MACSJ0717.5+3745[J071722+374955]
 5: MACSJ0717.5+3745[J071723+374953]
 6: MACSJ0717.5+3745[J071723+374935]
-7: MACSJ0717.5+3745[J071724+374937]",1 (tie),109.345232,37.82904,https://www.legacysurvey.org/viewer?ra=109.345232&dec=37.82904&layer=ls-dr10&zoom=16,cutouts_697/group_0646.jpg,,,,,,,,
+7: MACSJ0717.5+3745[J071724+374937]",1 (tie),109.345232,37.82904,https://www.legacysurvey.org/viewer?ra=109.345232&dec=37.82904&layer=ls-dr10&zoom=16,cutouts_697/group_0646.jpg,,,,,,,,,
 647,only arcs,6,33.49,"1: J114932.2+222253.2
 2: J114932.3+222257.9
 3: J114933.2+222256.6
@@ -2379,7 +2379,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: MACSJ1149.5+2223[J114933+222256]
 4: MACSJ1149.5+2223[J114934+222315]
 5: MACSJ1149.5+2223[J114934+222300]
-6: MACSJ1149.5+2223[J114934+222252]",1 (tie),177.389146,22.383178,https://www.legacysurvey.org/viewer?ra=177.389146&dec=22.383178&layer=ls-dr10&zoom=16,cutouts_697/group_0647.jpg,,,,,,,,
+6: MACSJ1149.5+2223[J114934+222252]",1 (tie),177.389146,22.383178,https://www.legacysurvey.org/viewer?ra=177.389146&dec=22.383178&layer=ls-dr10&zoom=16,cutouts_697/group_0647.jpg,,,,,,,,,
 648,only arcs,5,33.9,"1: J001421.3-302243.2
 2: J001421.7-302245.8
 3: J001421.7-302247.1
@@ -2404,7 +2404,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 2: Abell2744[J001421-302245]
 3: Abell2744[J001421-302247]
 4: Abell2744[J001422-302256]
-5: Abell2744[J001423-302309]",1 (tie),3.592217,-30.381196,https://www.legacysurvey.org/viewer?ra=3.592217&dec=-30.381196&layer=ls-dr10&zoom=16,cutouts_697/group_0648.jpg,,,,,,,,
+5: Abell2744[J001423-302309]",1 (tie),3.592217,-30.381196,https://www.legacysurvey.org/viewer?ra=3.592217&dec=-30.381196&layer=ls-dr10&zoom=16,cutouts_697/group_0648.jpg,,,,,,,,,
 649,lens or cluster + arcs,8,34.15,"1: J115516.7+232421.4
 2: J115516.8+232431.7
 3: J115517.4+232434.7
@@ -2447,7 +2447,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: J1155+2324/A 1413
 6: Abell1413[J115517+232443]
 7: Abell1413[J115519+232424]
-8: Abell1413[J115519+232433]",5,178.824329,23.408097,https://www.legacysurvey.org/viewer?ra=178.824329&dec=23.408097&layer=ls-dr10&zoom=16,cutouts_697/group_0649.jpg,,,,,,,,
+8: Abell1413[J115519+232433]",5,178.824329,23.408097,https://www.legacysurvey.org/viewer?ra=178.824329&dec=23.408097&layer=ls-dr10&zoom=16,cutouts_697/group_0649.jpg,,,,,,,,,
 650,only arcs,7,34.81,"1: J224912.0-443310.6
 2: J224912.0-443333.9
 3: J224912.2-443315.2
@@ -2484,7 +2484,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: RXCJ2248.7-4431[J224912-443309]
 5: RXCJ2248.7-4431[J224913-443330]
 6: RXCJ2248.7-4431[J224914-443308]
-7: RXCJ2248.7-4431[J224914-443315]",1 (tie),342.304268,-44.554921,https://www.legacysurvey.org/viewer?ra=342.304268&dec=-44.554921&layer=ls-dr10&zoom=16,cutouts_697/group_0650.jpg,,,,,,,,
+7: RXCJ2248.7-4431[J224914-443315]",1 (tie),342.304268,-44.554921,https://www.legacysurvey.org/viewer?ra=342.304268&dec=-44.554921&layer=ls-dr10&zoom=16,cutouts_697/group_0650.jpg,,,,,,,,,
 651,lens or cluster + arcs,8,34.87,"1: J015948.3-084957.5
 2: J015948.3-084959.3
 3: J015949.0-085013.6
@@ -2527,7 +2527,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: MACSJ0159.8-0849[J015949-084958]
 6: J0159-0850
 7: MACSJ0159.8-0849[J015949-085008]
-8: MACSJ0159.8-0849[J015949-084941]",6,29.954635,-8.833218,https://www.legacysurvey.org/viewer?ra=29.954635&dec=-8.833218&layer=ls-dr10&zoom=16,cutouts_697/group_0651.jpg,,,,,,,,
+8: MACSJ0159.8-0849[J015949-084941]",6,29.954635,-8.833218,https://www.legacysurvey.org/viewer?ra=29.954635&dec=-8.833218&layer=ls-dr10&zoom=16,cutouts_697/group_0651.jpg,,,,,,,,,
 652,only arcs,13,35.68,"1: J065814.7-555633.5
 2: J065814.7-555639.2
 3: J065814.8-555645.9
@@ -2600,7 +2600,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 10: Bulletcluster[J065815-555623]
 11: Bulletcluster[J065816-555645]
 12: Bulletcluster[J065816-555619]
-13: Bulletcluster[J065816-555638]",1 (tie),104.564772,-55.943024,https://www.legacysurvey.org/viewer?ra=104.564772&dec=-55.943024&layer=ls-dr10&zoom=16,cutouts_697/group_0652.jpg,,,,,,,,
+13: Bulletcluster[J065816-555638]",1 (tie),104.564772,-55.943024,https://www.legacysurvey.org/viewer?ra=104.564772&dec=-55.943024&layer=ls-dr10&zoom=16,cutouts_697/group_0652.jpg,,,,,,,,,
 653,lens or cluster + arcs,7,36.01,"1: J120922.8+264023.3
 2: J120923.3+264036.2
 3: J120923.4+264039.5
@@ -2637,7 +2637,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: CSWA8/SDSS J1209+2640/SDSS J120923.7+264046
 5: [J120924+264054]
 6: [J120924+264052]
-7: [J120924+264045]",4,182.349052,26.678494,https://www.legacysurvey.org/viewer?ra=182.349052&dec=26.678494&layer=ls-dr10&zoom=16,cutouts_697/group_0653.jpg,,,,,,,,
+7: [J120924+264045]",4,182.349052,26.678494,https://www.legacysurvey.org/viewer?ra=182.349052&dec=26.678494&layer=ls-dr10&zoom=16,cutouts_697/group_0653.jpg,,,,,,,,,
 654,only arcs,7,36.44,"1: J003210.5+180854.1
 2: J003211.1+180918.9
 3: J003211.2+180851.7
@@ -2674,7 +2674,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: RXCJ0032.1+1808[J003211+180908]
 5: RXCJ0032.1+1808[J003211+180909]
 6: RXCJ0032.1+1808[J003211+180910]
-7: RXCJ0032.1+1808[J003212+180918]",1 (tie),8.047631,18.152114,https://www.legacysurvey.org/viewer?ra=8.047631&dec=18.152114&layer=ls-dr10&zoom=16,cutouts_697/group_0654.jpg,,,,,,,,
+7: RXCJ0032.1+1808[J003212+180918]",1 (tie),8.047631,18.152114,https://www.legacysurvey.org/viewer?ra=8.047631&dec=18.152114&layer=ls-dr10&zoom=16,cutouts_697/group_0654.jpg,,,,,,,,,
 655,lens or cluster + arcs,9,37.96,"1: J140101.0+025249.2
 2: J140102.1+025242.7
 3: J140102.2+025245.3
@@ -2723,7 +2723,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 6: Abell1835[J140102+025239]
 7: Abell1835[J140103+025306]
 8: Abell1835[J140103+025305]
-9: Abell1835[J140103+025304]",2,210.260489,2.882093,https://www.legacysurvey.org/viewer?ra=210.260489&dec=2.882093&layer=ls-dr10&zoom=16,cutouts_697/group_0655.jpg,,,,,,,,
+9: Abell1835[J140103+025304]",2,210.260489,2.882093,https://www.legacysurvey.org/viewer?ra=210.260489&dec=2.882093&layer=ls-dr10&zoom=16,cutouts_697/group_0655.jpg,,,,,,,,,
 656,only arcs,6,41.61,"1: J071716.9+375034.8
 2: J071717.6+375035.5
 3: J071718.1+375053.5
@@ -2754,7 +2754,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: MACSJ0717.5+3745[J071718+375053]
 4: MACSJ0717.5+3745[J071718+375044]
 5: MACSJ0717.5+3745[J071718+375110]
-6: MACSJ0717.5+3745[J071719+375044]",1 (tie),109.326069,37.846478,https://www.legacysurvey.org/viewer?ra=109.326069&dec=37.846478&layer=ls-dr10&zoom=16,cutouts_697/group_0656.jpg,,,,,,,,
+6: MACSJ0717.5+3745[J071719+375044]",1 (tie),109.326069,37.846478,https://www.legacysurvey.org/viewer?ra=109.326069&dec=37.846478&layer=ls-dr10&zoom=16,cutouts_697/group_0656.jpg,,,,,,,,,
 657,only arcs,9,41.64,"1: J003207.5+180651.9
 2: J003207.6+180648.6
 3: J003207.7+180649.5
@@ -2803,7 +2803,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 6: RXCJ0032.1+1808[J003208+180628]
 7: RXCJ0032.1+1808[J003208+180640]
 8: RXCJ0032.1+1808[J003208+180624]
-9: RXCJ0032.1+1808[J003209+180624]",1 (tie),8.033829,18.111163,https://www.legacysurvey.org/viewer?ra=8.033829&dec=18.111163&layer=ls-dr10&zoom=16,cutouts_697/group_0657.jpg,,,,,,,,
+9: RXCJ0032.1+1808[J003209+180624]",1 (tie),8.033829,18.111163,https://www.legacysurvey.org/viewer?ra=8.033829&dec=18.111163&layer=ls-dr10&zoom=16,cutouts_697/group_0657.jpg,,,,,,,,,
 658,lens or cluster + arcs,16,43.25,"1: J044308.3+021019.1
 2: J044308.4+021027.2
 3: J044309.1+021026.4
@@ -2894,7 +2894,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 13: MS0440.5+0204[J044310+021033]
 14: MS0440.5+0204[J044310+021005]
 15: MS0440.5+0204[J044310+021029]
-16: MS0440.5+0204[J044311+021010]",7,70.790859,2.171005,https://www.legacysurvey.org/viewer?ra=70.790859&dec=2.171005&layer=ls-dr10&zoom=16,cutouts_697/group_0658.jpg,,,,,,,,
+16: MS0440.5+0204[J044311+021010]",7,70.790859,2.171005,https://www.legacysurvey.org/viewer?ra=70.790859&dec=2.171005&layer=ls-dr10&zoom=16,cutouts_697/group_0658.jpg,,,,,,,,,
 659,lens or cluster + arcs,15,44.6,"1: J080055.6+360343.5
 2: J080055.7+360341.7
 3: J080056.1+360320.9
@@ -2979,7 +2979,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 12: Abell611[J080058+360318]
 13: Abell611[J080058+360322]
 14: Abell611[J080058+360327]
-15: Abell611[J080058+360313]",7,120.237778,36.057918,https://www.legacysurvey.org/viewer?ra=120.237778&dec=36.057918&layer=ls-dr10&zoom=16,cutouts_697/group_0659.jpg,,,,,,,,
+15: Abell611[J080058+360313]",7,120.237778,36.057918,https://www.legacysurvey.org/viewer?ra=120.237778&dec=36.057918&layer=ls-dr10&zoom=16,cutouts_697/group_0659.jpg,,,,,,,,,
 660,lens or cluster + arcs,11,44.7,"1: J010251.8-491517.0
 2: J010252.6-491519.6
 3: J010252.7-491518.7
@@ -3040,7 +3040,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 8: ACT-CLJ0102-49151[J010254-491519]
 9: ACT-CLJ0102-49151[J010255-491500]
 10: ACT-CLJ0102-49151[J010255-491501]
-11: ACT-CLJ0102-49151[J010256-491507]",4,15.724712,-49.252475,https://www.legacysurvey.org/viewer?ra=15.724712&dec=-49.252475&layer=ls-dr10&zoom=16,cutouts_697/group_0660.jpg,,,,,,,,
+11: ACT-CLJ0102-49151[J010256-491507]",4,15.724712,-49.252475,https://www.legacysurvey.org/viewer?ra=15.724712&dec=-49.252475&layer=ls-dr10&zoom=16,cutouts_697/group_0660.jpg,,,,,,,,,
 661,lens or cluster + arcs,14,47.98,"1: J161547.2-060839.7
 2: J161547.2-060841.1
 3: J161547.2-060845.7
@@ -3119,7 +3119,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 11: Abell2163[J161549-060858]
 12: J1615-0609
 13: Abell2163[J161549-060845]/Abell2163[J161549-060844]
-14: Abell2163[J161549-060836]/Abell2163[J161549-060835]",12,243.952244,-6.145578,https://www.legacysurvey.org/viewer?ra=243.952244&dec=-6.145578&layer=ls-dr10&zoom=16,cutouts_697/group_0661.jpg,,,,,,,,
+14: Abell2163[J161549-060836]/Abell2163[J161549-060835]",12,243.952244,-6.145578,https://www.legacysurvey.org/viewer?ra=243.952244&dec=-6.145578&layer=ls-dr10&zoom=16,cutouts_697/group_0661.jpg,,,,,,,,,
 662,lens or cluster + arcs,6,48.53,"1: J064749.4+701433.9
 2: J064750.4+701454.9
 3: J064751.6+701448.8
@@ -3150,7 +3150,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 3: MACSJ0647.7+7015[J064751+701448]
 4: MACSJ0647.7+7015[J064751+701424]
 5: MACSJ0647.7+7015[J064754+701510]
-6: MACSJ0647.7+7015[J064755+701456]",2,101.967555,70.246775,https://www.legacysurvey.org/viewer?ra=101.967555&dec=70.246775&layer=ls-dr10&zoom=16,cutouts_697/group_0662.jpg,,,,,,,,
+6: MACSJ0647.7+7015[J064755+701456]",2,101.967555,70.246775,https://www.legacysurvey.org/viewer?ra=101.967555&dec=70.246775&layer=ls-dr10&zoom=16,cutouts_697/group_0662.jpg,,,,,,,,,
 663,only arcs,7,49.79,"1: J224919.1-443149.1
 2: J224919.5-443152.3
 3: J224919.7-443211.2
@@ -3187,7 +3187,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: RXCJ2248.7-4431[J224921-443206]
 5: RXCJ2248.7-4431[J224921-443158]
 6: RXCJ2248.7-4431[J224922-443202]
-7: RXCJ2248.7-4431[J224923-443204]",1 (tie),342.337928,-44.5335,https://www.legacysurvey.org/viewer?ra=342.337928&dec=-44.5335&layer=ls-dr10&zoom=16,cutouts_697/group_0663.jpg,,,,,,,,
+7: RXCJ2248.7-4431[J224923-443204]",1 (tie),342.337928,-44.5335,https://www.legacysurvey.org/viewer?ra=342.337928&dec=-44.5335&layer=ls-dr10&zoom=16,cutouts_697/group_0663.jpg,,,,,,,,,
 664,only arcs,8,49.97,"1: J114942.5+221742.4
 2: J114943.7+221740.4
 3: J114943.8+221742.7
@@ -3230,7 +3230,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 5: MACSJ1149.5+2223[J114944+221732]
 6: MACSJ1149.5+2223[J114944+221746]
 7: MACSJ1149.5+2223[J114945+221712]
-8: MACSJ1149.5+2223[J114945+221730]",1 (tie),177.43437,22.2937,https://www.legacysurvey.org/viewer?ra=177.43437&dec=22.2937&layer=ls-dr10&zoom=16,cutouts_697/group_0664.jpg,,,,,,,,
+8: MACSJ1149.5+2223[J114945+221730]",1 (tie),177.43437,22.2937,https://www.legacysurvey.org/viewer?ra=177.43437&dec=22.2937&layer=ls-dr10&zoom=16,cutouts_697/group_0664.jpg,,,,,,,,,
 665,only arcs,14,51.44,"1: J121218.1+273343.2
 2: J121219.0+273324.6
 3: J121219.0+273329.1
@@ -3309,7 +3309,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 11: RMJ121218.5+273255.1[J121221+273318]
 12: RMJ121218.5+273255.1[J121221+273337]
 13: RMJ121218.5+273255.1[J121221+273327]
-14: RMJ121218.5+273255.1[J121221+273336]",1 (tie),183.084565,27.558344,https://www.legacysurvey.org/viewer?ra=183.084565&dec=27.558344&layer=ls-dr10&zoom=16,cutouts_697/group_0665.jpg,,,,,,,,
+14: RMJ121218.5+273255.1[J121221+273336]",1 (tie),183.084565,27.558344,https://www.legacysurvey.org/viewer?ra=183.084565&dec=27.558344&layer=ls-dr10&zoom=16,cutouts_697/group_0665.jpg,,,,,,,,,
 666,only arcs,7,53.85,"1: J041634.3-240604.5
 2: J041634.4-240601.4
 3: J041635.5-240557.1
@@ -3346,7 +3346,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: MACSJ0416.1−2403[J041635-240601]
 5: MACSJ0416.1−2403[J041636-240558]
 6: MACSJ0416.1−2403[J041637-240610]
-7: MACSJ0416.1−2403[J041638-240618]",1 (tie),64.150167,-24.101278,https://www.legacysurvey.org/viewer?ra=64.150167&dec=-24.101278&layer=ls-dr10&zoom=16,cutouts_697/group_0666.jpg,,,,,,,,
+7: MACSJ0416.1−2403[J041638-240618]",1 (tie),64.150167,-24.101278,https://www.legacysurvey.org/viewer?ra=64.150167&dec=-24.101278&layer=ls-dr10&zoom=16,cutouts_697/group_0666.jpg,,,,,,,,,
 667,lens or cluster + arcs,14,55.89,"1: J010254.4-491603.6
 2: J010254.4-491604.5
 3: J010255.3-491626.1
@@ -3425,7 +3425,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 11: ACT-CLJ0102-49151[J010256-491545]
 12: DESJ0102-4916/J0102-4916/J0103-4916
 13: ACT-CLJ0102-49151[J010258-491637]
-14: ACT-CLJ0102-49151[J010258-491635]",12,15.734707,-49.269793,https://www.legacysurvey.org/viewer?ra=15.734707&dec=-49.269793&layer=ls-dr10&zoom=16,cutouts_697/group_0667.jpg,,,,,,,,
+14: ACT-CLJ0102-49151[J010258-491635]",12,15.734707,-49.269793,https://www.legacysurvey.org/viewer?ra=15.734707&dec=-49.269793&layer=ls-dr10&zoom=16,cutouts_697/group_0667.jpg,,,,,,,,,
 668,only arcs,15,56.27,"1: J035618.4-533751.0
 2: J035619.0-533756.7
 3: J035619.8-533759.0
@@ -3496,7 +3496,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 12: CLUSTER
 13: CLUSTER
 14: CLUSTER
-15: CLUSTER",SPT-CLJ0356–5337,0,False,"1: SPT-CLJ0356–5337[J035618-533751]
+15: CLUSTER",SPT-CLJ0356-5337,0,False,"1: SPT-CLJ0356–5337[J035618-533751]
 2: SPT-CLJ0356–5337[J035619-533756]
 3: SPT-CLJ0356–5337[J035619-533758]/SPT-CLJ0356–5337[J035619-533759]
 4: SPT-CLJ0356–5337[J035620-533744]
@@ -3510,7 +3510,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 12: SPT-CLJ0356–5337[J035621-533806]
 13: SPT-CLJ0356–5337[J035622-533757]
 14: SPT-CLJ0356–5337[J035622-533753]
-15: SPT-CLJ0356–5337[J035624-533810]",1 (tie),59.087093,-53.63085,https://www.legacysurvey.org/viewer?ra=59.087093&dec=-53.63085&layer=ls-dr10&zoom=16,cutouts_697/group_0668.jpg,,,,,,,,
+15: SPT-CLJ0356–5337[J035624-533810]",1 (tie),59.087093,-53.63085,https://www.legacysurvey.org/viewer?ra=59.087093&dec=-53.63085&layer=ls-dr10&zoom=16,cutouts_697/group_0668.jpg,,,,,,,,,
 669,lens or cluster + arcs,20,58.16,"1: J065833.1-555722.7
 2: J065833.4-555704.1
 3: J065833.4-555729.3
@@ -3625,7 +3625,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 17: Bulletcluster[J065837-555653]
 18: 1E0657-56
 19: Bulletcluster[J065838-555701]
-20: Bulletcluster[J065839-555704]",18,104.650127,-55.951432,https://www.legacysurvey.org/viewer?ra=104.650127&dec=-55.951432&layer=ls-dr10&zoom=16,cutouts_697/group_0669.jpg,,,,,,,,
+20: Bulletcluster[J065839-555704]",18,104.650127,-55.951432,https://www.legacysurvey.org/viewer?ra=104.650127&dec=-55.951432&layer=ls-dr10&zoom=16,cutouts_697/group_0669.jpg,,,,,,,,,
 670,only arcs,7,58.76,"1: J055326.0-334310.2
 2: J055326.3-334254.6
 3: J055326.9-334227.3
@@ -3662,7 +3662,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: MACSJ0553.4−3342[J055326-334237]
 5: MACSJ0553.4−3342[J055327-334243]
 6: MACSJ0553.4−3342[J055327-334215]
-7: MACSJ0553.4−3342[J055327-334230]",1 (tie),88.362863,-33.711079,https://www.legacysurvey.org/viewer?ra=88.362863&dec=-33.711079&layer=ls-dr10&zoom=16,cutouts_697/group_0670.jpg,,,,,,,,
+7: MACSJ0553.4−3342[J055327-334230]",1 (tie),88.362863,-33.711079,https://www.legacysurvey.org/viewer?ra=88.362863&dec=-33.711079&layer=ls-dr10&zoom=16,cutouts_697/group_0670.jpg,,,,,,,,,
 671,lens or cluster + arcs,41,59.21,"1: J221455.7-140002.3
 2: J221455.9-140007.2
 3: J221455.9-140011.5
@@ -3903,7 +3903,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 38: MACS2214[J221458-140036]
 39: MACS2214[J221458-140020]
 40: MACS2214[J221458-140025]
-41: MACS2214[J221459-140024]",24,333.739151,-14.003398,https://www.legacysurvey.org/viewer?ra=333.739151&dec=-14.003398&layer=ls-dr10&zoom=16,cutouts_697/group_0671.jpg,,,,,,,,
+41: MACS2214[J221459-140024]",24,333.739151,-14.003398,https://www.legacysurvey.org/viewer?ra=333.739151&dec=-14.003398&layer=ls-dr10&zoom=16,cutouts_697/group_0671.jpg,,,,,,,,,
 672,only arcs,11,60.06,"1: J114938.4+221819.1
 2: J114939.3+221819.6
 3: J114939.5+221811.4
@@ -3964,7 +3964,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 8: MACSJ1149.5+2223[J114941+221804]
 9: MACSJ1149.5+2223[J114942+221804]
 10: MACSJ1149.5+2223[J114942+221835]
-11: MACSJ1149.5+2223[J114942+221828]",1 (tie),177.420788,22.305289,https://www.legacysurvey.org/viewer?ra=177.420788&dec=22.305289&layer=ls-dr10&zoom=16,cutouts_697/group_0672.jpg,,,,,,,,
+11: MACSJ1149.5+2223[J114942+221828]",1 (tie),177.420788,22.305289,https://www.legacysurvey.org/viewer?ra=177.420788&dec=22.305289&layer=ls-dr10&zoom=16,cutouts_697/group_0672.jpg,,,,,,,,,
 673,only arcs,15,60.64,"1: J114936.5+221800.0
 2: J114936.7+221740.9
 3: J114936.8+221716.8
@@ -4049,7 +4049,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 12: MACSJ1149.5+2223[J114939+221739]
 13: MACSJ1149.5+2223[J114939+221736]
 14: MACSJ1149.5+2223[J114940+221730]
-15: MACSJ1149.5+2223[J114940+221732]",1 (tie),177.409389,22.293117,https://www.legacysurvey.org/viewer?ra=177.409389&dec=22.293117&layer=ls-dr10&zoom=16,cutouts_697/group_0673.jpg,,,,,,,,
+15: MACSJ1149.5+2223[J114940+221732]",1 (tie),177.409389,22.293117,https://www.legacysurvey.org/viewer?ra=177.409389&dec=22.293117&layer=ls-dr10&zoom=16,cutouts_697/group_0673.jpg,,,,,,,,,
 674,lens or cluster + arcs,32,61.08,"1: J135947.0+623059.4
 2: J135947.3+623102.6
 3: J135947.6+623118.2
@@ -4236,7 +4236,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 29: MS1358.4+6245[J135952+623112]
 30: MS1358.4+6245[J135953+623119]
 31: MS1358.4+6245[J135953+623059]
-32: MS1358.4+6245[J135954+623104]",15,209.96145,62.518313,https://www.legacysurvey.org/viewer?ra=209.96145&dec=62.518313&layer=ls-dr10&zoom=16,cutouts_697/group_0674.jpg,,,,,,,,
+32: MS1358.4+6245[J135954+623104]",15,209.96145,62.518313,https://www.legacysurvey.org/viewer?ra=209.96145&dec=62.518313&layer=ls-dr10&zoom=16,cutouts_697/group_0674.jpg,,,,,,,,,
 675,lens or cluster + arcs,21,61.7,"1: J213509.9-010250.8
 2: J213510.0-010248.2
 3: J213510.9-010238.3
@@ -4357,7 +4357,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 18: MACSJ2135.2-0102[J213513-010256]
 19: MACSJ2135.2-0102[J213513-010315]
 20: MACSJ2135.2-0102[J213513-010310]
-21: MACSJ2135.2-0102[J213514-010241]",11,323.800725,-1.047878,https://www.legacysurvey.org/viewer?ra=323.800725&dec=-1.047878&layer=ls-dr10&zoom=16,cutouts_697/group_0675.jpg,,,,,,,,
+21: MACSJ2135.2-0102[J213514-010241]",11,323.800725,-1.047878,https://www.legacysurvey.org/viewer?ra=323.800725&dec=-1.047878&layer=ls-dr10&zoom=16,cutouts_697/group_0675.jpg,,,,,,,,,
 676,only arcs,10,66.66,"1: J041627.7-240710.7
 2: J041627.9-240715.6
 3: J041628.6-240734.8
@@ -4412,7 +4412,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 7: MACSJ0416.1−2403[J041630-240726]
 8: MACSJ0416.1−2403[J041630-240717]
 9: MACSJ0416.1−2403[J041631-240730]
-10: MACSJ0416.1−2403[J041632-240729]",1 (tie),64.123462,-24.12257,https://www.legacysurvey.org/viewer?ra=64.123462&dec=-24.12257&layer=ls-dr10&zoom=16,cutouts_697/group_0676.jpg,,,,,,,,
+10: MACSJ0416.1−2403[J041632-240729]",1 (tie),64.123462,-24.12257,https://www.legacysurvey.org/viewer?ra=64.123462&dec=-24.12257&layer=ls-dr10&zoom=16,cutouts_697/group_0676.jpg,,,,,,,,,
 677,only arcs,11,67.09,"1: J041631.5-240630.0
 2: J041631.7-240646.7
 3: J041632.1-240616.8
@@ -4473,7 +4473,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 8: MACSJ0416.1−2403[J041635-240621]
 9: MACSJ0416.1−2403[J041635-240642]
 10: MACSJ0416.1−2403[J041635-240648]
-11: MACSJ0416.1−2403[J041636-240630]",1 (tie),64.140837,-24.109253,https://www.legacysurvey.org/viewer?ra=64.140837&dec=-24.109253&layer=ls-dr10&zoom=16,cutouts_697/group_0677.jpg,,,,,,,,
+11: MACSJ0416.1−2403[J041636-240630]",1 (tie),64.140837,-24.109253,https://www.legacysurvey.org/viewer?ra=64.140837&dec=-24.109253&layer=ls-dr10&zoom=16,cutouts_697/group_0677.jpg,,,,,,,,,
 678,lens or cluster + arcs,17,68.74,"1: J003208.6+180805.0
 2: J003208.8+180742.1
 3: J003209.6+180755.1
@@ -4570,7 +4570,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 14: RXCJ0032.1+1808[J003212+180722]
 15: RXCJ0032.1+1808[J003212+180736]
 16: RXCJ0032.1+1808[J003212+180735]
-17: RXCJ0032.1+1808[J003212+180754]",7,8.04692,18.129201,https://www.legacysurvey.org/viewer?ra=8.04692&dec=18.129201&layer=ls-dr10&zoom=16,cutouts_697/group_0678.jpg,,,,,,,,
+17: RXCJ0032.1+1808[J003212+180754]",7,8.04692,18.129201,https://www.legacysurvey.org/viewer?ra=8.04692&dec=18.129201&layer=ls-dr10&zoom=16,cutouts_697/group_0678.jpg,,,,,,,,,
 679,lens or cluster + arcs,26,69.79,"1: J032939.0-021149.3
 2: J032939.6-021200.6
 3: J032940.0-021151.7
@@ -4721,7 +4721,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 23: MACSJ0329.6-0211[J032942-021147]
 24: MACSJ0329.6-0211[J032943-021117]
 25: MACSJ0329.6−0211[J032943-021145]
-26: MACSJ0329.6−0211[J032943-021128]",12,52.423352,-2.194732,https://www.legacysurvey.org/viewer?ra=52.423352&dec=-2.194732&layer=ls-dr10&zoom=16,cutouts_697/group_0679.jpg,,,,,,,,
+26: MACSJ0329.6−0211[J032943-021128]",12,52.423352,-2.194732,https://www.legacysurvey.org/viewer?ra=52.423352&dec=-2.194732&layer=ls-dr10&zoom=16,cutouts_697/group_0679.jpg,,,,,,,,,
 680,only arcs,7,72.0,"1: J003210.1+180832.8
 2: J003211.1+180825.9
 3: J003212.3+180824.4
@@ -4758,7 +4758,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 4: RXCJ0032.1+1808[J003213+180826]
 5: RXCJ0032.1+1808[J003214+180821]
 6: RXCJ0032.1+1808[J003214+180840]
-7: RXCJ0032.1+1808[J003215+180817]",1 (tie),8.054083,18.140862,https://www.legacysurvey.org/viewer?ra=8.054083&dec=18.140862&layer=ls-dr10&zoom=16,cutouts_697/group_0680.jpg,,,,,,,,
+7: RXCJ0032.1+1808[J003215+180817]",1 (tie),8.054083,18.140862,https://www.legacysurvey.org/viewer?ra=8.054083&dec=18.140862&layer=ls-dr10&zoom=16,cutouts_697/group_0680.jpg,,,,,,,,,
 681,lens or cluster + arcs,12,72.29,"1: J014252.2+443751.4
 2: J014252.6+443808.6
 3: J014252.7+443810.3
@@ -4825,7 +4825,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 9: RXCJ0142.9+4438[J014256+443827]/RXCJ0142.9+4438[J014256+443828]
 10: RXCJ0142.9+4438[J014257+443753]
 11: RXCJ0142.9+4438[J014257+443808]
-12: RXCJ0142.9+4438[J014258+443820]",4,25.729918,44.636964,https://www.legacysurvey.org/viewer?ra=25.729918&dec=44.636964&layer=ls-dr10&zoom=16,cutouts_697/group_0681.jpg,,,,,,,,
+12: RXCJ0142.9+4438[J014258+443820]",4,25.729918,44.636964,https://www.legacysurvey.org/viewer?ra=25.729918&dec=44.636964&layer=ls-dr10&zoom=16,cutouts_697/group_0681.jpg,,,,,,,,,
 682,only arcs,15,74.33,"1: J224918.7-443309.6
 2: J224919.0-443345.7
 3: J224919.1-443311.0
@@ -4910,7 +4910,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 12: RXCJ2248.7-4431[J224920-443310]
 13: RXCJ2248.7-4431[J224921-443321]
 14: RXCJ2248.7-4431[J224921-443240]
-15: RXCJ2248.7-4431[J224922-443328]",1 (tie),342.333997,-44.551926,https://www.legacysurvey.org/viewer?ra=342.333997&dec=-44.551926&layer=ls-dr10&zoom=16,cutouts_697/group_0682.jpg,,,,,,,,
+15: RXCJ2248.7-4431[J224922-443328]",1 (tie),342.333997,-44.551926,https://www.legacysurvey.org/viewer?ra=342.333997&dec=-44.551926&layer=ls-dr10&zoom=16,cutouts_697/group_0682.jpg,,,,,,,,,
 683,only arcs,10,74.89,"1: J224914.5-443238.4
 2: J224914.7-443225.8
 3: J224915.3-443232.7
@@ -4965,7 +4965,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 7: RXCJ2248.7-4431[J224915-443241]
 8: RXCJ2248.7-4431[J224916-443154]
 9: RXCJ2248.7-4431[J224916-443138]
-10: RXCJ2248.7-4431[J224917-443245]",1 (tie),342.3153,-44.538948,https://www.legacysurvey.org/viewer?ra=342.3153&dec=-44.538948&layer=ls-dr10&zoom=16,cutouts_697/group_0683.jpg,,,,,,,,
+10: RXCJ2248.7-4431[J224917-443245]",1 (tie),342.3153,-44.538948,https://www.legacysurvey.org/viewer?ra=342.3153&dec=-44.538948&layer=ls-dr10&zoom=16,cutouts_697/group_0683.jpg,,,,,,,,,
 684,lens or cluster + arcs,23,75.78,"1: J055317.9-334229.9
 2: J055318.1-334245.5
 3: J055318.4-334227.0
@@ -5098,7 +5098,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 20: MACSJ0553.4−3342[J055322-334251]
 21: MACSJ0553.4−3342[J055322-334234]
 22: MACSJ0553.4−3342[J055322-334155]
-23: J0553-3342",7,88.335532,-33.707811,https://www.legacysurvey.org/viewer?ra=88.335532&dec=-33.707811&layer=ls-dr10&zoom=16,cutouts_697/group_0684.jpg,,,,,,,,
+23: J0553-3342",7,88.335532,-33.707811,https://www.legacysurvey.org/viewer?ra=88.335532&dec=-33.707811&layer=ls-dr10&zoom=16,cutouts_697/group_0684.jpg,,,,,,,,,
 685,lens or cluster + arcs,69,77.47,"1: J025738.8-220911.9
 2: J025739.1-220916.0
 3: J025739.1-220917.0
@@ -5507,7 +5507,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 66: MACS0257[J025742-220926]
 67: MACS0257[J025742-220906]
 68: MACS0257[J025742-220916]
-69: MACS0257[J025743-220928]",30,44.421661,-22.154798,https://www.legacysurvey.org/viewer?ra=44.421661&dec=-22.154798&layer=ls-dr10&zoom=16,cutouts_697/group_0685.jpg,,,,,,,,
+69: MACS0257[J025743-220928]",30,44.421661,-22.154798,https://www.legacysurvey.org/viewer?ra=44.421661&dec=-22.154798&layer=ls-dr10&zoom=16,cutouts_697/group_0685.jpg,,,,,,,,,
 686,only arcs,23,78.97,"1: J121214.8+273320.0
 2: J121215.2+273343.2
 3: J121215.3+273304.1
@@ -5640,7 +5640,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 20: RMJ121218.5+273255.1[J121218+273251]
 21: RMJ121218.5+273255.1[J121218+273253]
 22: RMJ121218.5+273255.1[J121218+273303]
-23: RMJ121218.5+273255.1[J121218+273249]",1 (tie),183.070265,27.550856,https://www.legacysurvey.org/viewer?ra=183.070265&dec=27.550856&layer=ls-dr10&zoom=16,cutouts_697/group_0686.jpg,,,,,,,,
+23: RMJ121218.5+273255.1[J121218+273249]",1 (tie),183.070265,27.550856,https://www.legacysurvey.org/viewer?ra=183.070265&dec=27.550856&layer=ls-dr10&zoom=16,cutouts_697/group_0686.jpg,,,,,,,,,
 687,lens or cluster + arcs,46,81.75,"1: J212924.0-074119.7
 2: J212924.0-074122.0
 3: J212924.2-074135.9
@@ -5911,7 +5911,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 43: MACSJ2129.4−0741[J212928-074142]
 44: MACSJ2129.4−0741[J212928-074117]
 45: MACSJ2129.4−0741[J212928-074141]
-46: MACSJ2129.4−0741[J212929-074113]",29,322.358478,-7.690809,https://www.legacysurvey.org/viewer?ra=322.358478&dec=-7.690809&layer=ls-dr10&zoom=16,cutouts_697/group_0687.jpg,,,,,,,,
+46: MACSJ2129.4−0741[J212929-074113]",29,322.358478,-7.690809,https://www.legacysurvey.org/viewer?ra=322.358478&dec=-7.690809&layer=ls-dr10&zoom=16,cutouts_697/group_0687.jpg,,,,,,,,,
 688,only arcs,30,98.5,"1: J071711.5+374929.1
 2: J071711.8+374916.5
 3: J071712.6+374921.5
@@ -6086,7 +6086,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 27: MACSJ0717.5+3745[J071718+374941]
 28: MACSJ0717.5+3745[J071719+374852]
 29: MACSJ0717.5+3745[J071719+374905]
-30: MACSJ0717.5+3745[J071719+374939]",1 (tie),109.318675,37.823876,https://www.legacysurvey.org/viewer?ra=109.318675&dec=37.823876&layer=ls-dr10&zoom=16,cutouts_697/group_0688.jpg,,,,,,,,
+30: MACSJ0717.5+3745[J071719+374939]",1 (tie),109.318675,37.823876,https://www.legacysurvey.org/viewer?ra=109.318675&dec=37.823876&layer=ls-dr10&zoom=16,cutouts_697/group_0688.jpg,,,,,,,,,
 689,lens or cluster + arcs,97,98.96,"1: J120609.6-084747.6
 2: J120609.8-084821.9
 3: J120610.4-084748.0
@@ -6663,7 +6663,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 94: MACS1206−0847[J120615-084827]
 95: MACS1206−0847[J120615-084816]/MACS1206−0847[J120615-084815]
 96: MACS1206−0847[J120615-084818]
-97: MACS1206−0847[J120615-084823]/MACS1206−0847[J120615-084822]",39,181.553046,-8.801069,https://www.legacysurvey.org/viewer?ra=181.553046&dec=-8.801069&layer=ls-dr10&zoom=16,cutouts_697/group_0689.jpg,,,,,,,,
+97: MACS1206−0847[J120615-084823]/MACS1206−0847[J120615-084822]",39,181.553046,-8.801069,https://www.legacysurvey.org/viewer?ra=181.553046&dec=-8.801069&layer=ls-dr10&zoom=16,cutouts_697/group_0689.jpg,,,,,,,,,
 690,only arcs,18,99.62,"1: J001353.2-302257.6
 2: J001353.6-302302.4
 3: J001353.8-302207.4
@@ -6766,7 +6766,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 15: Abell2744[J001355-302217]
 16: Abell2744[J001355-302228]
 17: Abell2744[J001355-302305]
-18: Abell2744[J001356-302236]",1 (tie),3.478919,-30.376646,https://www.legacysurvey.org/viewer?ra=3.478919&dec=-30.376646&layer=ls-dr10&zoom=16,cutouts_697/group_0690.jpg,,,,,,,,
+18: Abell2744[J001356-302236]",1 (tie),3.478919,-30.376646,https://www.legacysurvey.org/viewer?ra=3.478919&dec=-30.376646&layer=ls-dr10&zoom=16,cutouts_697/group_0690.jpg,,,,,,,,,
 691,only arcs,26,100.83,"1: J024010.6-013710.2
 2: J024011.2-013656.3
 3: J024011.3-013635.0
@@ -6917,7 +6917,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 23: A370[J024014-013657]
 24: A370[J024015-013650]
 25: A370[J024015-013717]
-26: A370[J024015-013647]",1 (tie),40.055569,-1.621285,https://www.legacysurvey.org/viewer?ra=40.055569&dec=-1.621285&layer=ls-dr10&zoom=16,cutouts_697/group_0691.jpg,,,,,,,,
+26: A370[J024015-013647]",1 (tie),40.055569,-1.621285,https://www.legacysurvey.org/viewer?ra=40.055569&dec=-1.621285&layer=ls-dr10&zoom=16,cutouts_697/group_0691.jpg,,,,,,,,,
 692,lens or cluster + arcs,63,118.29,"1: J114932.8+222404.6
 2: J114933.0+222421.0
 3: J114933.4+222355.3
@@ -7290,7 +7290,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 60: MACSJ1149.5+2223[J114939+222507]
 61: MACSJ1149.5+2223[J114939+222501]
 62: MACSJ1149.5+2223[J114940+222449]
-63: MACSJ1149.5+2223[J114940+222502]",10 (tie),177.401768,22.401331,https://www.legacysurvey.org/viewer?ra=177.401768&dec=22.401331&layer=ls-dr10&zoom=16,cutouts_697/group_0692.jpg,,,,,,,,
+63: MACSJ1149.5+2223[J114940+222502]",10 (tie),177.401768,22.401331,https://www.legacysurvey.org/viewer?ra=177.401768&dec=22.401331&layer=ls-dr10&zoom=16,cutouts_697/group_0692.jpg,,,,,,,,,
 693,lens or cluster + arcs,152,119.49,"1: J001418.2-302416.1
 2: J001418.3-302407.6
 3: J001418.3-302409.1
@@ -8197,7 +8197,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 149: Abell2744[J001424-302437]
 150: Abell2744[J001424-302402]
 151: Abell2744[J001424-302414]
-152: Abell2744[J001425-302433]",25 (tie),3.589096,-30.402363,https://www.legacysurvey.org/viewer?ra=3.589096&dec=-30.402363&layer=ls-dr10&zoom=16,cutouts_697/group_0693.jpg,,,,,,,,
+152: Abell2744[J001425-302433]",25 (tie),3.589096,-30.402363,https://www.legacysurvey.org/viewer?ra=3.589096&dec=-30.402363&layer=ls-dr10&zoom=16,cutouts_697/group_0693.jpg,,,,,,,,,
 694,lens or cluster + arcs,53,133.27,"1: J041730.3-115333.1
 2: J041730.7-115340.2
 3: J041731.1-115352.4
@@ -8458,7 +8458,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 50: CLUSTER
 51: CLUSTER
 52: CLUSTER
-53: CLUSTER",MACSJ0417.5–1154,0,False,"1: MACSJ0417.5–1154[J041730-115333]
+53: CLUSTER",MACSJ0417.5-1154,0,False,"1: MACSJ0417.5–1154[J041730-115333]
 2: MACSJ0417.5–1154[J041730-115340]
 3: MACSJ0417.5–1154[J041731-115352]
 4: MACSJ0417.5–1154[J041731-115318]
@@ -8510,7 +8510,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 50: MACSJ0417.5–1154[J041735-115512]
 51: MACSJ0417.5–1154[J041736-115437]
 52: MACSJ0417.5–1154[J041736-115446]
-53: MACSJ0417.5–1154[J041736-115508]",30,64.39023,-11.903529,https://www.legacysurvey.org/viewer?ra=64.39023&dec=-11.903529&layer=ls-dr10&zoom=16,cutouts_697/group_0694.jpg,,,,,,,,
+53: MACSJ0417.5–1154[J041736-115508]",30,64.39023,-11.903529,https://www.legacysurvey.org/viewer?ra=64.39023&dec=-11.903529&layer=ls-dr10&zoom=16,cutouts_697/group_0694.jpg,,,,,,,,,
 695,lens or cluster + arcs,219,138.41,"1: J041605.4-240427.5
 2: J041605.4-240428.5
 3: J041605.5-240438.1
@@ -9819,7 +9819,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 216: MACSJ0416.1−2403[J041612-240359]
 217: MACSJ0416.1−2403[J041613-240343]
 218: MACSJ0416.1−2403[J041613-240356]
-219: MACSJ0416.1−2403[J041614-240353]",132,64.036741,-24.072887,https://www.legacysurvey.org/viewer?ra=64.036741&dec=-24.072887&layer=ls-dr10&zoom=16,cutouts_697/group_0695.jpg,,,,,,,,
+219: MACSJ0416.1−2403[J041614-240353]",132,64.036741,-24.072887,https://www.legacysurvey.org/viewer?ra=64.036741&dec=-24.072887&layer=ls-dr10&zoom=16,cutouts_697/group_0695.jpg,,,,,,,,,
 696,lens or cluster + arcs,140,146.36,"1: J224837.5-443244.2
 2: J224837.7-443242.5
 3: J224838.2-443238.2
@@ -10654,7 +10654,7 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 137: RXCJ2248.7-4431[J224847-443114]
 138: RXCJ2248.7-4431[J224847-443208]
 139: RXCJ2248.7-4431[J224847-443205]
-140: RXCJ2248.7-4431[J224848-443120]",75,342.181915,-44.532075,https://www.legacysurvey.org/viewer?ra=342.181915&dec=-44.532075&layer=ls-dr10&zoom=16,cutouts_697/group_0696.jpg,,,,,,,,
+140: RXCJ2248.7-4431[J224848-443120]",75,342.181915,-44.532075,https://www.legacysurvey.org/viewer?ra=342.181915&dec=-44.532075&layer=ls-dr10&zoom=16,cutouts_697/group_0696.jpg,,,,,,,,,
 697,lens or cluster + arcs,202,215.28,"1: J071723.2+374519.9
 2: J071723.4+374528.4
 3: J071724.7+374520.9
@@ -11861,4 +11861,4 @@ Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_
 199: MACSJ0717.5+3745[J071740+374445]
 200: MACSJ0717.5+3745[J071740+374419]
 201: MACSJ0717.5+3745[J071740+374506]
-202: MACSJ0717.5+3745[J071741+374452]",80,109.384239,37.752586,https://www.legacysurvey.org/viewer?ra=109.384239&dec=37.752586&layer=ls-dr10&zoom=16,cutouts_697/group_0697.jpg,,,,,,,,
+202: MACSJ0717.5+3745[J071741+374452]",80,109.384239,37.752586,https://www.legacysurvey.org/viewer?ra=109.384239&dec=37.752586&layer=ls-dr10&zoom=16,cutouts_697/group_0697.jpg,,,,,,,,,
