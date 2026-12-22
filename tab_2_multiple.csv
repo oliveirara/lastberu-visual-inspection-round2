@@ -1,0 +1,395 @@
+Group,Category,N_Systems,Max_Sep_arcsec,JNAMEs,Papers,Grades,z_L,Published_Lens_Type,Arc_Parent_Names,Arcs_Without_Parent,Has_Round1_System,Original_IDs,Automatic_Position,Mean_RA,Mean_DEC,Legacy_Viewer,Cutout,Decision_Ana,Members_to_merge,Correct_Position,Other_RA_DEC,Lens_Scale,Decision_William,Decision_Final,Comments
+507,3+ systems,3,1.92,"1: J092101.4+035521.6
+2: J092101.4+035522.8
+3: J092101.5+035521.8","1: Canameras_et_al._2021
+2: Chan_et_al._2020
+3: Moustakas_et_al._2012/Shu_et_al._2022/Sonnenfeld_et_al._2020","1: 1.8
+2: 2.6
+3: B","1: 0.4724
+2: -
+3: 0.472","1: -
+2: GALAXY
+3: GALAXY",,0,False,"1: HSCJ0921+0355
+2: HSCJ092101+035521
+3: J0921+0355/HSCJ092101+035521/HSCJ092101.55+035521.9",3,140.256157,3.922812,https://www.legacysurvey.org/viewer?ra=140.256157&dec=3.922812&layer=ls-dr10&zoom=16,cutouts_697/group_0507.jpg,,,,,,,,
+508,3+ systems,3,2.04,"1: J122948.6+013652.4
+2: J122948.7+013652.7
+3: J122948.7+013653.9","1: Canameras_et_al._2021/Wong_et_al._2022
+2: Moustakas_et_al._2012/Petrillo_et_al._2019
+3: Shu_et_al._2022","1: 1.8/C
+2: -
+3: B","1: 0.6183
+2: -
+3: 0.76","1: -
+2: -
+3: -",,0,False,"1: HSCJ1229+0136/HSC J122948+013652
+2: J1229+0136/LinKS bonus 15
+3: HSCJ122948+013653",1 (tie),187.453011,1.61474,https://www.legacysurvey.org/viewer?ra=187.453011&dec=1.61474&layer=ls-dr10&zoom=16,cutouts_697/group_0508.jpg,,,,,,,,
+509,3+ systems,3,2.19,"1: J221320.1+035434.0
+2: J221320.1+035436.0
+3: J221320.2+035436.0","1: Shu_et_al._2022
+2: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Jaelani_et_al._2020","1: B
+2: B
+3: B","1: 0.67
+2: 0.67
+3: 0.67","1: -
+2: CLUSTER/GROUP/CLUSTER
+3: GROUP/CLUSTER",,0,False,"1: HSCJ221320+035434
+2: J2213+0354/HSCJ221320.11+035436.0
+3: HSC J2213+0354",2,333.33402,3.909817,https://www.legacysurvey.org/viewer?ra=333.33402&dec=3.909817&layer=ls-dr10&zoom=16,cutouts_697/group_0509.jpg,,,,,,,,
+510,3+ systems,3,2.49,"1: J143153.4-013352.1
+2: J143153.4-013353.3
+3: J143153.5-013354.0","1: Canameras_et_al._2021/Moustakas_et_al._2012/Shu_et_al._2022/Sonnenfeld_et_al._2020
+2: Sonnenfeld_et_al._2020
+3: Chan_et_al._2020","1: 2.2/B
+2: C
+3: 1.8","1: 0.671/0.7
+2: 0.671
+3: -","1: GALAXY
+2: GALAXY
+3: GALAXY",,0,False,"1: HSCJ1431-0133/J1431-0133/HSCJ143153-013352/HSCJ143153.41-013352.1
+2: HSCJ143153.41-013353.3
+3: HSCJ143153-013353",1,217.972692,-1.564769,https://www.legacysurvey.org/viewer?ra=217.972692&dec=-1.564769&layer=ls-dr10&zoom=16,cutouts_697/group_0510.jpg,,,,,,,,
+511,3+ systems,3,2.5,"1: J121052.3-011904.8
+2: J121052.4-011904.9
+3: J121052.4-011905.2","1: Chan_et_al._2020
+2: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Canameras_et_al._2021/Shu_et_al._2022/Sonnenfeld_et_al._2019/Sonnenfeld_et_al._2020","1: 2.6
+2: B
+3: 3.0/A","1: -
+2: 0.7
+3: 0.6998/0.7","1: GALAXY
+2: GALAXY
+3: GALAXY",,0,False,"1: HSCJ121052-011904
+2: J1210-0119/HSCJ121052.40-011905.0
+3: HSCJ1210-0119/HSCJ121052-011905/HSCJ121052.49-011905.2",3,182.718342,-1.318056,https://www.legacysurvey.org/viewer?ra=182.718342&dec=-1.318056&layer=ls-dr10&zoom=16,cutouts_697/group_0511.jpg,,,,,,,,
+512,3+ systems,4,2.52,"1: J084632.5-015416.9
+2: J084632.5-015417.7
+3: J084632.6-015416.7
+4: J084632.7-015417.6","1: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+2: Canameras_et_al._2021
+3: Huang_et_al._2021/Shu_et_al._2022
+4: Jaelani_et_al._2020","1: B
+2: 2.0
+3: A/B
+4: B","1: 1.03
+2: 0.99
+3: 0.5422/0.78
+4: 1.03","1: CLUSTER/GROUP/CLUSTER
+2: -
+3: -
+4: GROUP/CLUSTER",,0,False,"1: J0846-0154/HSCJ084632.59-015416.9
+2: HSCJ0846-0154
+3: DESI-131.6362-01.9047/HSCJ084632-015416
+4: HSC J0846-0154",3 (tie),131.63597,-1.904793,https://www.legacysurvey.org/viewer?ra=131.63597&dec=-1.904793&layer=ls-dr10&zoom=16,cutouts_697/group_0512.jpg,,,,,,,,
+513,3+ systems,3,2.7,"1: J020420.3-044354.8
+2: J020420.3-044355.5
+3: J020420.4-044356.3","1: Canameras_et_al._2021
+2: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Sonnenfeld_et_al._2020","1: 1.6
+2: C
+3: C","1: 0.32
+2: 0.32
+3: 0.28","1: -
+2: GALAXY/GROUP/CLUSTER
+3: GALAXY",,0,False,"1: HSCJ0204-0443
+2: J0204-0443/HSCJ020420.38-044355.6
+3: HSCJ020420.45-044356.4",2,31.084903,-4.732107,https://www.legacysurvey.org/viewer?ra=31.084903&dec=-4.732107&layer=ls-dr10&zoom=16,cutouts_697/group_0513.jpg,,,,,,,,
+514,3+ systems,3,2.71,"1: J001454.0-005707.9
+2: J001454.1-005708.3
+3: J001454.1-005709.0","1: Furlanetto_et_al._2013
+2: CS82/Moustakas_et_al._2012/O'Donnell_et_al._2022/Sonnenfeld_et_al._2020
+3: Jaelani_et_al._2020","1: -
+2: 5/B
+3: B","1: 0.535
+2: 0.535/0.53
+3: 0.535","1: CLUSTER
+2: CLUSTER/GROUP/CLUSTER
+3: GROUP/CLUSTER",,0,False,"1: SOGRAS0014-0057
+2: CS82SL00:14:54-00:57:08/J0014-0057/DESJ0014-0057/HSCJ001454.10-005708.3
+3: HSC J0014-0057",2,3.72539,-0.952346,https://www.legacysurvey.org/viewer?ra=3.72539&dec=-0.952346&layer=ls-dr10&zoom=16,cutouts_697/group_0514.jpg,,,,,,,,
+515,3+ systems,3,2.8,"1: J155517.7+415138.6
+2: J155517.7+415139.6
+3: J155518.0+415138.9","1: Canameras_et_al._2021/Moustakas_et_al._2012/Savary_et_al._2022/Shu_et_al._2022/Sonnenfeld_et_al._2020/Talbot_et_al._2021
+2: Chan_et_al._2020
+3: Canameras_et_al._2020","1: 2.8/SL/A/B/A+
+2: 3.0
+3: 2.75","1: 0.5553/0.555/0.555317
+2: -
+3: 0.5553","1: GALAXY
+2: GALAXY
+3: -",,0,False,"1: HSCJ1555+4151/J1555+4151/UNIONS J155517+415138/HSCJ155517+415138/HSCJ155517.74+415138.7/SDSS J1555+4151
+2: HSCJ155517+415138
+3: PS1J1555+4151",1,238.824322,41.860852,https://www.legacysurvey.org/viewer?ra=238.824322&dec=41.860852&layer=ls-dr10&zoom=16,cutouts_697/group_0515.jpg,,,,,,,,
+516,3+ systems,3,2.87,"1: J092455.7+021924.9
+2: J092455.8+021923.5
+3: J092455.9+021922.8","1: Moustakas_et_al._2012
+2: Sonnenfeld_et_al._2020
+3: Chan_et_al._2020","1: A
+2: A
+3: 3.0","1: 0.394
+2: 0.394
+3: -","1: GALAXY
+2: GALAXY
+3: GALAXY",,0,False,"1: SDSSJ0924+0219
+2: HSCJ092455.82+021923.6
+3: HSCJ092455+021923",2,141.232696,2.323277,https://www.legacysurvey.org/viewer?ra=141.232696&dec=2.323277&layer=ls-dr10&zoom=16,cutouts_697/group_0516.jpg,,,,,,,,
+517,3+ systems,4,2.97,"1: J021408.0-053530.9
+2: J021408.0-053532.2
+3: J021408.0-053532.3
+4: J021408.1-053533.6","1: Rojas_et_al._2022
+2: More_et_al._2012/Sonnenfeld_et_al._2020
+3: Cabanac_et_al._2007/Jaelani_et_al._2020/Moustakas_et_al._2012
+4: O'Donnell_et_al._2022","1: ML
+2: 4.0/A
+3: 1/A
+4: 7","1: -
+2: 0.48/0.445
+3: 0.495/0.445/0.48
+4: 0.45","1: -
+2: GROUP/CLUSTER
+3: GROUP/CLUSTER/GROUP
+4: -",,0,False,"1: DES J021408-053530
+2: SA22/HSCJ021408.09-053532.3
+3: SL2SJ021408-053532/HSC J0214-0535
+4: DESJ0214-0535",4 (tie),33.533643,-5.592308,https://www.legacysurvey.org/viewer?ra=33.533643&dec=-5.592308&layer=ls-dr10&zoom=16,cutouts_697/group_0517.jpg,,,,,,,,
+518,3+ systems,3,2.97,"1: J120111.3+012636.6
+2: J120111.4+012635.8
+3: J120111.5+012635.0","1: Petrillo_et_al._2019/Sonnenfeld_et_al._2020/Storfer_et_al._2024
+2: Jaelani_et_al._2020
+3: Moustakas_et_al._2012/Sonnenfeld_et_al._2020","1: B/D
+2: B
+3: B","1: 0.62/0.602
+2: 0.62
+3: 0.59","1: GROUP/CLUSTER
+2: GROUP/CLUSTER
+3: CLUSTER/GALAXY",,0,False,"1: LinKS bonus 27/HSCJ120111.35+012636.6/DESI-180.2973+01.4435
+2: HSC J1201+0126
+3: J1201+0126/HSCJ120111.51+012635.0",1,180.297686,1.443295,https://www.legacysurvey.org/viewer?ra=180.297686&dec=1.443295&layer=ls-dr10&zoom=16,cutouts_697/group_0518.jpg,,,,,,,,
+519,3+ systems,3,3.06,"1: J021407.9-020629.1
+2: J021408.0-020628.4
+3: J021408.0-020631.5","1: Jaelani_et_al._2020
+2: Canameras_et_al._2020/Jacobs_et_al._2019/Moustakas_et_al._2012/O'Donnell_et_al._2022/Rojas_et_al._2022/Sonnenfeld_et_al._2020
+3: Shu_et_al._2022","1: B
+2: 2.0/3/ML/B
+3: B","1: 0.67
+2: 0.61/0.67
+3: 0.77","1: GROUP/CLUSTER
+2: CLUSTER/GROUP/CLUSTER
+3: -",,0,False,"1: HSC J0214-0206
+2: PS1J0214-0206/DESJ0214-0206/J0214-0206/DES J021407-020628/HSCJ021407.99-020628.4
+3: HSCJ021408-020631",2,33.53334,-2.108257,https://www.legacysurvey.org/viewer?ra=33.53334&dec=-2.108257&layer=ls-dr10&zoom=16,cutouts_697/group_0519.jpg,,,,,,,,
+520,3+ systems,3,3.23,"1: J114705.3+011911.4
+2: J114705.4+011909.4
+3: J114705.5+011909.1","1: Shu_et_al._2022
+2: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Jaelani_et_al._2020","1: B
+2: B
+3: B","1: 0.75
+2: 0.636
+3: 0.636","1: -
+2: CLUSTER/GROUP/CLUSTER
+3: GROUP/CLUSTER",,0,False,"1: HSCJ114705+011911
+2: J1147+0119/HSCJ114705.45+011909.5
+3: HSC J1147+0119",2,176.772757,1.319447,https://www.legacysurvey.org/viewer?ra=176.772757&dec=1.319447&layer=ls-dr10&zoom=16,cutouts_697/group_0520.jpg,,,,,,,,
+521,3+ systems,3,3.87,"1: J121022.6-011159.0
+2: J121022.7-011200.7
+3: J121022.8-011201.8","1: Canameras_et_al._2021/Moustakas_et_al._2012/Petrillo_et_al._2019
+2: Jaelani_et_al._2020/Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Shu_et_al._2022/Sonnenfeld_et_al._2020","1: 2.2
+2: B
+3: B/C","1: 0.5744
+2: 0.574
+3: 0.53/0.55","1: -
+2: GROUP/CLUSTER/GALAXY
+3: GALAXY",,0,False,"1: HSCJ1210-0111/J1210-0111/LinKS bonus 195
+2: HSC J1210-0112/J1210-0112/HSCJ121022.75-011200.7
+3: HSCJ121022-011201/HSCJ121022.86-011201.7",1 (tie),182.594832,-1.200141,https://www.legacysurvey.org/viewer?ra=182.594832&dec=-1.200141&layer=ls-dr10&zoom=16,cutouts_697/group_0521.jpg,,,,,,,,
+522,3+ systems,3,4.08,"1: J232947.7-012050.1
+2: J232947.8-012047.7
+3: J232947.9-012051.5","1: Rojas_et_al._2022
+2: Diehl_et_al._2017/Jaelani_et_al._2020/Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Jacobs_et_al._2019","1: ML
+2: 6.0/B
+3: <2","1: -
+2: 0.58/0.537
+3: -","1: -
+2: GROUP/CLUSTER/CLUSTER
+3: -",,0,False,"1: DES J232947-012050
+2: DESJ2329-0120/HSC J2329-0120/J2329-0120/HSCJ232947.81-012047.4
+3: DES 132578371",2,352.449302,-1.347169,https://www.legacysurvey.org/viewer?ra=352.449302&dec=-1.347169&layer=ls-dr10&zoom=16,cutouts_697/group_0522.jpg,,,,,,,,
+523,3+ systems,3,4.54,"1: J222609.0+004142.0
+2: J222609.2+004141.6
+3: J222609.3+004142.1","1: Canameras_et_al._2020
+2: Jaelani_et_al._2020/Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Canameras_et_al._2021/Diehl_et_al._2017/Jacobs_et_al._2019/Rojas_et_al._2022/Shu_et_al._2022/Sonnenfeld_et_al._2020/Tran_et_al._2022","1: 3.0
+2: A
+3: 2.8/7.0/2.7/SL/A","1: 0.6471
+2: 0.647
+3: 0.6471/0.72/0.74/0.647","1: -
+2: GROUP/CLUSTER/CLUSTER
+3: GROUP/CLUSTER",,0,False,"1: PS1J2226+0041
+2: HSC J2226+0041/J2226+0041/HSCJ222609.22+004141.6
+3: HSCJ2226+0041/DESJ2226+0041/DES J222609+004142/HSCJ222609+004141/HSCJ222609.30+004142.0/AGEL 222609+004142",3,336.53822,0.694978,https://www.legacysurvey.org/viewer?ra=336.53822&dec=0.694978&layer=ls-dr10&zoom=16,cutouts_697/group_0523.jpg,,,,,,,,
+524,3+ systems,3,5.24,"1: J124724.6+364403.9
+2: J124724.6+364407.0
+3: J124725.0+364403.9","1: Savary_et_al._2022
+2: Huang_et_al._2021
+3: Canameras_et_al._2020","1: ML
+2: C
+3: 2.5","1: -
+2: 0.6986
+3: 0.5756","1: -
+2: -
+3: -",,0,False,"1: UNIONS J124724+364403
+2: DESI-191.8527+36.7353
+3: PS1J1247+3644",1,191.853206,36.734721,https://www.legacysurvey.org/viewer?ra=191.853206&dec=36.734721&layer=ls-dr10&zoom=16,cutouts_697/group_0524.jpg,,,,,,,,
+525,3+ systems,4,5.3,"1: J221418.7+011036.4
+2: J221418.8+011033.8
+3: J221418.8+011037.9
+4: J221418.9+011038.7","1: Diehl_et_al._2017/Sonnenfeld_et_al._2020
+2: More_et_al._2012/Moustakas_et_al._2012
+3: Jaelani_et_al._2020
+4: Rojas_et_al._2022/Storfer_et_al._2024","1: 4.0/B
+2: 3.0/B
+3: B
+4: ML/D","1: 0.58/0.566
+2: 0.74
+3: 0.566
+4: 0.5663","1: GROUP/CLUSTER
+2: GROUP
+3: GROUP/CLUSTER
+4: -",,0,False,"1: DESJ2214+0110/HSCJ221418.72+011036.5
+2: SA125/SL2SJ221419+011034
+3: HSC J2214+0110
+4: DES J221418+011038/DESI-333.5789+01.1774",1 (tie),333.578542,1.176872,https://www.legacysurvey.org/viewer?ra=333.578542&dec=1.176872&layer=ls-dr10&zoom=16,cutouts_697/group_0525.jpg,,,,,,,,
+526,3+ systems,3,5.44,"1: J003507.1-252659.7
+2: J003507.3-252658.5
+3: J003507.5-252657.5","1: O'Donnell_et_al._2022
+2: Rojas_et_al._2022
+3: Jacobs_et_al._2019/Moustakas_et_al._2012","1: 8
+2: SL
+3: 2.7","1: 0.64
+2: -
+3: 0.74","1: -
+2: -
+3: GALAXY",,0,False,"1: DESJ0035-2526
+2: DES J003507-252658
+3: DESJ0035-2526/J0035-2526",1 (tie),8.780699,-25.449615,https://www.legacysurvey.org/viewer?ra=8.780699&dec=-25.449615&layer=ls-dr10&zoom=16,cutouts_697/group_0526.jpg,,,,,,,,
+527,3+ systems,3,5.59,"1: J020504.9-403828.2
+2: J020505.2-403828.9
+3: J020505.3-403831.2","1: Jacobs_et_al._2019/Moustakas_et_al._2012
+2: Rojas_et_al._2022
+3: Diehl_et_al._2017/Nord_et_al._2020","1: 2.0
+2: SL
+3: 8.0/Inconclusive","1: 0.58
+2: -
+3: 0.61","1: GALAXY
+2: -
+3: -",,0,False,"1: DESJ0205-4038/J0205-4038
+2: DES J020505-403828
+3: DESJ0205-4038/DES J0205-4038",3,31.271429,-40.641521,https://www.legacysurvey.org/viewer?ra=31.271429&dec=-40.641521&layer=ls-dr10&zoom=16,cutouts_697/group_0527.jpg,,,,,,,,
+528,3+ systems,3,5.78,"1: J033036.0-294941.2
+2: J033036.2-294942.7
+3: J033036.2-294946.3","1: Storfer_et_al._2024
+2: Jacobs_et_al._2019/Moustakas_et_al._2012
+3: Storfer_et_al._2024","1: D
+2: <2
+3: B","1: 0.243
+2: -
+3: 0.229","1: -
+2: GALAXY
+3: -",,0,False,"1: DESI-052.6503-29.8281
+2: DES 430572426/J0330-2949
+3: DESI-052.6512-29.8295",3 (tie),52.650919,-29.828736,https://www.legacysurvey.org/viewer?ra=52.650919&dec=-29.828736&layer=ls-dr10&zoom=16,cutouts_697/group_0528.jpg,,,,,,,,
+529,3+ systems,3,5.91,"1: J054244.0-201140.7
+2: J054244.2-201140.8
+3: J054244.3-201143.3","1: Storfer_et_al._2024
+2: Storfer_et_al._2024
+3: Stein_et_al._2022","1: D
+2: C
+3: B","1: 0.437
+2: 0.382
+3: 0.43749475","1: -
+2: -
+3: -",,0,False,"1: DESI-085.6834-20.1946
+2: DESI-085.6844-20.1947
+3: 24292054",3 (tie),85.684256,-20.194901,https://www.legacysurvey.org/viewer?ra=85.684256&dec=-20.194901&layer=ls-dr10&zoom=16,cutouts_697/group_0529.jpg,,,,,,,,
+530,3+ systems,3,5.96,"1: J144132.6-005358.2
+2: J144132.8-005359.6
+3: J144133.0-005401.7","1: Huang_et_al._2021/Jaelani_et_al._2020/Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+2: Sonnenfeld_et_al._2020
+3: Tran_et_al._2022/Zaborowski_et_al._2023","1: C/A
+2: A
+3: B","1: 0.5167/0.57/0.49
+2: 0.57
+3: 0.53761","1: GROUP/CLUSTER/CLUSTER/GALAXY
+2: GROUP/CLUSTER
+3: -",,0,False,"1: DESI-220.3862-00.8996/HSC J1441-0053/J1441-0053/HSCJ144132.68-005358.2
+2: HSCJ144132.81-005359.6
+3: AGEL 144133-005401/DESI-220.3862-00.8996",3,220.386792,-0.899959,https://www.legacysurvey.org/viewer?ra=220.386792&dec=-0.899959&layer=ls-dr10&zoom=16,cutouts_697/group_0530.jpg,,,,,,,,
+531,3+ systems,5,7.3,"1: J092136.5+021409.6
+2: J092136.5+021410.1
+3: J092136.6+021409.4
+4: J092136.6+021410.6
+5: J092137.0+021408.9","1: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+2: Petrillo_et_al._2019
+3: Canameras_et_al._2021/Shu_et_al._2022/Sonnenfeld_et_al._2020
+4: Jaelani_et_al._2020
+5: Canameras_et_al._2020","1: B
+2: -
+3: 2.4/B
+4: B
+5: 2.75","1: 0.319
+2: -
+3: 0.3191/0.319/0.34
+4: 0.319
+5: 0.3191","1: GALAXY/GROUP/CLUSTER
+2: -
+3: GALAXY
+4: GROUP/CLUSTER
+5: -",,0,False,"1: J0921+0214/HSCJ092136.58+021409.6
+2: LinKS bonus 100
+3: HSCJ0921+0214/HSCJ092136+021409/HSCJ092136.66+021409.5
+4: HSC J0921+0214
+5: PS1J0921+0214",3,140.402792,2.236046,https://www.legacysurvey.org/viewer?ra=140.402792&dec=2.236046&layer=ls-dr10&zoom=16,cutouts_697/group_0531.jpg,,,,,,,,
+532,3+ systems,3,9.95,"1: J085446.0-012137.0
+2: J085446.5-012137.0
+3: J085446.6-012138.5","1: Cabanac_et_al._2007
+2: Canameras_et_al._2021/More_et_al._2012/Moustakas_et_al._2012/Petrillo_et_al._2019/Sonnenfeld_et_al._2020
+3: Jaelani_et_al._2020","1: 1
+2: 2.6/4.0/A/54.0
+3: A","1: 0.35
+2: 0.3557/0.48/0.351/0.34
+3: 0.34","1: -
+2: GROUP/GROUP/CLUSTER
+3: GROUP/CLUSTER",,0,False,"1: SL2SJ085446-012137
+2: HSCJ0854-0121/SA66/SL2SJ085447-012137/LinKS 2558/HSCJ085446.51-012137.1
+3: HSC J0854-0121",1,133.693319,-1.360426,https://www.legacysurvey.org/viewer?ra=133.693319&dec=-1.360426&layer=ls-dr10&zoom=16,cutouts_697/group_0532.jpg,,,,,,,,
+533,3+ systems,3,12.25,"1: J221513.3+010240.6
+2: J221513.6+010238.9
+3: J221514.1+010240.6","1: Canameras_et_al._2021/Diehl_et_al._2017/Jaelani_et_al._2020/Shu_et_al._2022/Sonnenfeld_et_al._2020
+2: Moustakas_et_al._2012/Sonnenfeld_et_al._2020
+3: Storfer_et_al._2024","1: 1.8/4.0/B
+2: C
+3: D","1: 0.69/0.74/0.71/0.73
+2: 0.8
+3: 0.6996","1: GROUP/CLUSTER
+2: CLUSTER/GALAXY
+3: -",,0,False,"1: HSCJ2215+0102/DESJ2215+0102/HSC J2215+0102/HSCJ221513+010240/HSCJ221513.34+010240.2
+2: J2215+0102/HSCJ221513.68+010238.9
+3: DESI-333.8091+01.0446",1,333.807236,1.044457,https://www.legacysurvey.org/viewer?ra=333.807236&dec=1.044457&layer=ls-dr10&zoom=16,cutouts_697/group_0533.jpg,,,,,,,,
+534,3+ systems,3,16.42,"1: J004324.8-203717.0
+2: J004325.0-203714.8
+3: J004325.1-203701.2","1: Huang_et_al._2021
+2: Moustakas_et_al._2012
+3: O'Donnell_et_al._2022","1: A
+2: -
+3: 9","1: 0.3381
+2: 0.292
+3: 0.28","1: -
+2: CLUSTER
+3: -",,0,False,"1: DESI-010.8534-20.6214
+2: J0043-2037
+3: DESJ0043-2037B",3,10.854234,-20.619729,https://www.legacysurvey.org/viewer?ra=10.854234&dec=-20.619729&layer=ls-dr10&zoom=16,cutouts_697/group_0534.jpg,,,,,,,,
