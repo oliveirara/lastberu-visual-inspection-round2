@@ -1,17 +1,33 @@
 # LaStBeRu: visual inspection, round 2
 
-Marked cutouts of the 697 candidate duplicate groups found by `Duplicate_Finder.py` (20″) on LaStBeRu v1.1 (33,813 systems, `slcomp-dev` commit `b986e26`). In this version only records within 1″ of each other are joined automatically, plus the 108 groups of round 1.
+Marked images of the 689 cases of round 2 of the visual inspection of LaStBeRu v1.1. A case is two or more systems close to each other, which may be the same lens system. The inspectors look at the images and answer in a shared Google Sheet. No case of round 2 is joined before that.
 
-| Table | Groups | Content |
-|---|---:|---|
-| [`tab_1_pairs.csv`](tab_1_pairs.csv) | 506 | two systems |
-| [`tab_2_multiple.csv`](tab_2_multiple.csv) | 28 | three or more systems |
-| [`tab_3_arcs.csv`](tab_3_arcs.csv) | 163 | with images or arcs of the MasterLens |
+The current images are in [`cutouts_689/`](cutouts_689): `case_NNNN.jpg`, with the number of the column `Case` in the sheet.
 
-The images are in `cutouts_697/group_NNNN.jpg`, one per `Group` of the tables. The circles 1, 2, 3… are the systems listed under the same numbers in `JNAMEs`. The white cross is the mean of their positions (`Mean_RA`, `Mean_DEC`). Each image shows the first survey with full colour among HSC, DES, DESI Legacy and SDSS, from the [Legacy Surveys viewer](https://www.legacysurvey.org/viewer), or Pan-STARRS for the two groups outside them (438 and 681). Groups 571 and 578 have a single band in every survey.
+## How to read an image
 
-The list comes from our own run of the script and is to be confirmed with the run of William Ramirez.
+| Mark | Meaning |
+|---|---|
+| Circles 1, 2, 3… | The systems of the case, with the same numbers as in the sheet |
+| White dots | The arcs of a cluster, joined by its name in the MasterLens. They are one system, with its circle at one arc |
+| White cross | The mean position of the systems: the position of the new system, if the case is joined |
 
-## Earlier list (57 groups, superseded)
+The title gives the case, the survey, the width of the image and the number of systems. North is up and east is left.
 
-`cutouts/` and `visual_inspection_round2_57_groups.csv` belong to the previous v1.1 (30,741 systems, commit `b4cf48b`), which still joined records with other automatic rules. They stay here because the first spreadsheet links to them.
+## Where the cases come from
+
+1. Records within 1″ of each other are one system. The arcs with the same cluster name in the MasterLens are also one system. This gives 32,288 systems.
+2. `Duplicate_Finder.py`, by William Ramirez, finds the systems close to each other, with a limit of 20″.
+3. The cases already inspected in round 1 are marked in the sheet: 78 of the 689.
+
+## Images
+
+Each image shows the first survey with full colour among HSC, DES, DESI Legacy and SDSS, from the [Legacy Surveys viewer](https://www.legacysurvey.org/viewer). Case 385 is outside them and uses Pan-STARRS.
+
+## Older files
+
+These belong to earlier lists and are no longer used. The case numbers are different.
+
+- `cutouts_final/`: 687 cases
+- `cutouts_697/`, `tab_1_pairs.csv`, `tab_2_multiple.csv`, `tab_3_arcs.csv`: 697 groups
+- `cutouts/`, `visual_inspection_round2_57_groups.csv`: 57 groups
